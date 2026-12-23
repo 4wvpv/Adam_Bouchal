@@ -1,6 +1,6 @@
-
 from management import add_order, delete_order, update_order_status
 from display import search_order, display_largest_order, display_orders, display_top_dish
+from data import save_orders
 
 def display_menu():
     print("===== RESTAURANT MANAGEMENT SYSTEM =====")
@@ -62,6 +62,7 @@ def main():
                 display_top_dish()
 
             case "0":
+                save_orders()
                 print("Goodbye!")
                 break
 
