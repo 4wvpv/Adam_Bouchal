@@ -1,0 +1,930 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.20)  23 DEC 2026 20:03
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"c:/Users/A M I R S T O R E/Desktop/cours enta S1/LATEX/main.tex"
+(c:/Users/A M I R S T O R E/Desktop/cours enta S1/LATEX/main.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+(c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2026-06-04 v1.4n Standard LaTeX document class
+(c:/texlive/2026/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@chapter=\count277
+\c@section=\count278
+\c@subsection=\count279
+\c@subsubsection=\count280
+\c@paragraph=\count281
+\c@subparagraph=\count282
+\c@figure=\count283
+\c@table=\count284
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (c:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+) (c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+) (c:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count285
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2104.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2105.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2106.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2108.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2133.
+\U@D=\dimen151
+\l@unhyphenated=\language91
+ (c:/texlive/2026/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count286
+ (c:/texlive/2026/texmf-dist/tex/generic/babel/locale/fr/babel-french.tex)
+Package babel Info: Importing font and identification data for 'french'
+(babel)             from babel-fr.ini. Reported on input line 4485.
+ (c:/texlive/2026/texmf-dist/tex/generic/babel-french/french.ldf
+Language: french 2026-11-08 v4.1c French support from the babel system
+ (c:/texlive/2026/texmf-dist/tex/generic/babel-french/french3.ldf
+Language: french 2026-11-08 v3.7g French support from the babel system
+\FB@stdchar=\count287
+Package babel Info: Making : an active character on input line 285.
+Package babel Info: Making ; an active character on input line 286.
+Package babel Info: Making ! an active character on input line 287.
+Package babel Info: Making ? an active character on input line 288.
+\FBguill@level=\count288
+\FBold@everypar=\toks19
+\FB@Mht=\dimen152
+\mc@charclass=\count289
+\mc@charfam=\count290
+\mc@charslot=\count291
+\std@mcc=\count292
+\dec@mcc=\count293
+\listindentFB=\dimen153
+\descindentFB=\dimen154
+\labelwidthFB=\dimen155
+\labelfullwidthFB=\dimen156
+\FB@pardim=\dimen157
+\parindentFFN=\dimen158
+\FBfnindent=\dimen159
+))) (c:/texlive/2026/texmf-dist/tex/latex/carlisle/scalefnt.sty) (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks20
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen160
+\Gin@req@width=\dimen161
+) (c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2026/11/15 v6.2 Page Geometry
+ (c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
+ (c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2026/11/17 v1.0h TeX engine tests
+))
+\Gm@cnth=\count294
+\Gm@cntv=\count295
+\c@Gm@tempcnt=\count296
+\Gm@bindingoffset=\dimen162
+\Gm@wd@mp=\dimen163
+\Gm@odd@mp=\dimen164
+\Gm@even@mp=\dimen165
+\Gm@layoutwidth=\dimen166
+\Gm@layoutheight=\dimen167
+\Gm@layouthoffset=\dimen168
+\Gm@layoutvoffset=\dimen169
+\Gm@dimlist=\toks21
+) (c:/texlive/2026/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+) (c:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count297
+\float@exts=\toks22
+\float@box=\box53
+\@float@everytoks=\toks23
+\@floatcapt=\box54
+) (c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count298
+) (./main.aux
+Package babel Info: 'french' activates 'french' shorthands.
+(babel)             Reported on input line 8.
+)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Info: Redefining \degres on input line 37.
+ (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count299
+\scratchdimen=\dimen170
+\scratchbox=\box55
+\nofMPsegments=\count300
+\nofMParguments=\count301
+\everyMPshowfont=\toks24
+\MPscratchCnt=\count302
+\MPscratchDim=\dimen171
+\MPnumerator=\count303
+\makeMPintoPDFobject=\count304
+\everyMPtoPDFconversion=\toks25
+) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=702.78308pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-38.1381pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package babel Info: Main language set to 'french'.
+(./page_de_garde.tex
+<images/logo_ENTAL.png, id=1, 1606.0pt x 401.5pt>
+File: images/logo_ENTAL.png Graphic file (type png)
+<use images/logo_ENTAL.png>
+Package pdftex.def Info: images/logo_ENTAL.png  used on input line 7.
+(pdftex.def)             Requested size: 256.0748pt x 64.01463pt.
+ [1
+
+{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <./images/logo_ENTAL.png>]) (./remerciements.tex) (./resume.tex [1
+
+]) [2
+
+] (./main.toc
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 5.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 5.
+ [3
+
+] [4])
+\tf@toc=\write3
+\openout3 = `main.toc'.
+
+ [5] (./introduction.tex
+Chapitre 1.
+[6
+
+]) (./tp1.tex [7]
+Chapitre 2.
+[8
+
+]
+<images/tp0ex1.png, id=41, 594.72188pt x 106.14656pt>
+File: images/tp0ex1.png Graphic file (type png)
+<use images/tp0ex1.png>
+Package pdftex.def Info: images/tp0ex1.png  used on input line 46.
+(pdftex.def)             Requested size: 318.66948pt x 56.87611pt.
+<images/tp0re1.png, id=42, 405.01312pt x 57.96657pt>
+File: images/tp0re1.png Graphic file (type png)
+<use images/tp0re1.png>
+Package pdftex.def Info: images/tp0re1.png  used on input line 56.
+(pdftex.def)             Requested size: 318.66948pt x 45.60999pt.
+<images/tp0ex2.png, id=43, 551.05875pt x 143.78719pt>
+File: images/tp0ex2.png Graphic file (type png)
+<use images/tp0ex2.png>
+Package pdftex.def Info: images/tp0ex2.png  used on input line 78.
+(pdftex.def)             Requested size: 318.66948pt x 83.15309pt.
+<images/tp0re2.png, id=44, 193.47281pt x 102.3825pt>
+File: images/tp0re2.png Graphic file (type png)
+<use images/tp0re2.png>
+Package pdftex.def Info: images/tp0re2.png  used on input line 88.
+(pdftex.def)             Requested size: 318.66948pt x 168.63638pt.
+ [9 <./images/tp0ex1.png> <./images/tp0re1.png> <./images/tp0ex2.png>]
+<images/tp0ex3.png, id=55, 885.3075pt x 275.0275pt>
+File: images/tp0ex3.png Graphic file (type png)
+<use images/tp0ex3.png>
+Package pdftex.def Info: images/tp0ex3.png  used on input line 115.
+(pdftex.def)             Requested size: 318.66948pt x 98.99722pt.
+<images/tp0re3.png, id=56, 253.94875pt x 136.51pt>
+File: images/tp0re3.png Graphic file (type png)
+<use images/tp0re3.png>
+Package pdftex.def Info: images/tp0re3.png  used on input line 123.
+(pdftex.def)             Requested size: 318.66948pt x 171.3057pt.
+ [10 <./images/tp0re2.png> <./images/tp0ex3.png (PNG copy)>]
+<images/tp0ex4.png, id=61, 1242.6425pt x 196.735pt>
+File: images/tp0ex4.png Graphic file (type png)
+<use images/tp0ex4.png>
+Package pdftex.def Info: images/tp0ex4.png  used on input line 144.
+(pdftex.def)             Requested size: 318.66948pt x 50.45042pt.
+<images/tp0re4.png, id=62, 502.87875pt x 54.2025pt>
+File: images/tp0re4.png Graphic file (type png)
+<use images/tp0re4.png>
+Package pdftex.def Info: images/tp0re4.png  used on input line 152.
+(pdftex.def)             Requested size: 318.66948pt x 34.34706pt.
+) (./tp2.tex [11 <./images/tp0re3.png (PNG copy)> <./images/tp0ex4.png (PNG copy)> <./images/tp0re4.png (PNG copy)>] [12]
+Chapitre 3.
+<images/tp1ex1.png, id=70, 550.30594pt x 64.74188pt>
+File: images/tp1ex1.png Graphic file (type png)
+<use images/tp1ex1.png>
+Package pdftex.def Info: images/tp1ex1.png  used on input line 12.
+(pdftex.def)             Requested size: 318.66948pt x 37.49202pt.
+<images/tp1re1.png, id=71, 395.22656pt x 40.65187pt>
+File: images/tp1re1.png Graphic file (type png)
+<use images/tp1re1.png>
+Package pdftex.def Info: images/tp1re1.png  used on input line 19.
+(pdftex.def)             Requested size: 318.66948pt x 32.77771pt.
+<images/tp1ex2.png, id=72, 409.53pt x 93.34875pt>
+File: images/tp1ex2.png Graphic file (type png)
+<use images/tp1ex2.png>
+Package pdftex.def Info: images/tp1ex2.png  used on input line 32.
+(pdftex.def)             Requested size: 318.66948pt x 72.64221pt.
+[13
+
+ <./images/tp1ex1.png> <./images/tp1re1.png>]
+<images/tp1re2.png, id=78, 531.9875pt x 82.3075pt>
+File: images/tp1re2.png Graphic file (type png)
+<use images/tp1re2.png>
+Package pdftex.def Info: images/tp1re2.png  used on input line 39.
+(pdftex.def)             Requested size: 318.66948pt x 49.30449pt.
+<images/tp1ex3.png, id=79, 185.19188pt x 53.19875pt>
+File: images/tp1ex3.png Graphic file (type png)
+<use images/tp1ex3.png>
+Package pdftex.def Info: images/tp1ex3.png  used on input line 52.
+(pdftex.def)             Requested size: 318.66948pt x 91.54306pt.
+<images/tp1re3.png, id=80, 156.585pt x 42.1575pt>
+File: images/tp1re3.png Graphic file (type png)
+<use images/tp1re3.png>
+Package pdftex.def Info: images/tp1re3.png  used on input line 59.
+(pdftex.def)             Requested size: 318.66948pt x 85.80714pt.
+ [14 <./images/tp1ex2.png> <./images/tp1re2.png (PNG copy)> <./images/tp1ex3.png> <./images/tp1re3.png (PNG copy)>]
+<images/tp1ex4.png, id=86, 680.5425pt x 91.84312pt>
+File: images/tp1ex4.png Graphic file (type png)
+<use images/tp1ex4.png>
+Package pdftex.def Info: images/tp1ex4.png  used on input line 72.
+(pdftex.def)             Requested size: 318.66948pt x 43.0065pt.
+<images/tp1re4.png, id=87, 643.40375pt x 83.31125pt>
+File: images/tp1re4.png Graphic file (type png)
+<use images/tp1re4.png>
+Package pdftex.def Info: images/tp1re4.png  used on input line 79.
+(pdftex.def)             Requested size: 318.66948pt x 41.26398pt.
+<images/tp1ex5.png, id=88, 728.7225pt x 92.59593pt>
+File: images/tp1ex5.png Graphic file (type png)
+<use images/tp1ex5.png>
+Package pdftex.def Info: images/tp1ex5.png  used on input line 92.
+(pdftex.def)             Requested size: 318.66948pt x 40.49083pt.
+<images/tp1re5.png, id=89, 726.715pt x 82.3075pt>
+File: images/tp1re5.png Graphic file (type png)
+<use images/tp1re5.png>
+Package pdftex.def Info: images/tp1re5.png  used on input line 99.
+(pdftex.def)             Requested size: 318.66948pt x 36.09357pt.
+ [15 <./images/tp1ex4.png> <./images/tp1re4.png (PNG copy)> <./images/tp1ex5.png> <./images/tp1re5.png (PNG copy)>]
+<images/tp1ex6.png, id=95, 828.84656pt x 153.57375pt>
+File: images/tp1ex6.png Graphic file (type png)
+<use images/tp1ex6.png>
+Package pdftex.def Info: images/tp1ex6.png  used on input line 112.
+(pdftex.def)             Requested size: 318.66948pt x 59.04288pt.
+<images/tp1re6.png, id=96, 791.95876pt x 166.6225pt>
+File: images/tp1re6.png Graphic file (type png)
+<use images/tp1re6.png>
+Package pdftex.def Info: images/tp1re6.png  used on input line 119.
+(pdftex.def)             Requested size: 318.66948pt x 67.04698pt.
+<images/tp1ex7.png, id=97, 647.41875pt x 243.91125pt>
+File: images/tp1ex7.png Graphic file (type png)
+<use images/tp1ex7.png>
+Package pdftex.def Info: images/tp1ex7.png  used on input line 133.
+(pdftex.def)             Requested size: 318.66948pt x 120.0572pt.
+ [16 <./images/tp1ex6.png> <./images/tp1re6.png (PNG copy)>]
+<images/tp1re7.png, id=102, 368.37625pt x 118.4425pt>
+File: images/tp1re7.png Graphic file (type png)
+<use images/tp1re7.png>
+Package pdftex.def Info: images/tp1re7.png  used on input line 140.
+(pdftex.def)             Requested size: 318.66948pt x 102.46037pt.
+<images/tp1ex8.png, id=103, 677.53125pt x 238.64156pt>
+File: images/tp1ex8.png Graphic file (type png)
+<use images/tp1ex8.png>
+Package pdftex.def Info: images/tp1ex8.png  used on input line 153.
+(pdftex.def)             Requested size: 318.66948pt x 112.24529pt.
+<images/tp1re8.png, id=104, 754.82pt x 266.9975pt>
+File: images/tp1re8.png Graphic file (type png)
+<use images/tp1re8.png>
+Package pdftex.def Info: images/tp1re8.png  used on input line 160.
+(pdftex.def)             Requested size: 318.66948pt x 112.72076pt.
+ [17 <./images/tp1ex7.png> <./images/tp1re7.png (PNG copy)> <./images/tp1ex8.png>]
+<images/tp1ex9.png, id=110, 748.29562pt x 121.95563pt>
+File: images/tp1ex9.png Graphic file (type png)
+<use images/tp1ex9.png>
+Package pdftex.def Info: images/tp1ex9.png  used on input line 174.
+(pdftex.def)             Requested size: 318.66948pt x 51.93558pt.
+<images/tp1re9.png, id=111, 750.805pt x 79.29625pt>
+File: images/tp1re9.png Graphic file (type png)
+<use images/tp1re9.png>
+Package pdftex.def Info: images/tp1re9.png  used on input line 181.
+(pdftex.def)             Requested size: 318.66948pt x 33.65628pt.
+<images/tp1ex10.png, id=112, 841.64438pt x 112.16907pt>
+File: images/tp1ex10.png Graphic file (type png)
+<use images/tp1ex10.png>
+Package pdftex.def Info: images/tp1ex10.png  used on input line 196.
+(pdftex.def)             Requested size: 318.66948pt x 42.47064pt.
+ [18 <./images/tp1re8.png (PNG copy)> <./images/tp1ex9.png> <./images/tp1re9.png (PNG copy)>]
+<images/tp1re10.png, id=118, 1046.91125pt x 85.31876pt>
+File: images/tp1re10.png Graphic file (type png)
+<use images/tp1re10.png>
+Package pdftex.def Info: images/tp1re10.png  used on input line 203.
+(pdftex.def)             Requested size: 318.66948pt x 25.96944pt.
+<images/tp1ex11.png, id=119, 769.37437pt x 205.5178pt>
+File: images/tp1ex11.png Graphic file (type png)
+<use images/tp1ex11.png>
+Package pdftex.def Info: images/tp1ex11.png  used on input line 216.
+(pdftex.def)             Requested size: 318.66948pt x 85.12523pt.
+<images/tp1re11.png, id=120, 868.24374pt x 156.585pt>
+File: images/tp1re11.png Graphic file (type png)
+<use images/tp1re11.png>
+Package pdftex.def Info: images/tp1re11.png  used on input line 223.
+(pdftex.def)             Requested size: 318.66948pt x 57.47202pt.
+ [19 <./images/tp1ex10.png> <./images/tp1re10.png (PNG copy)> <./images/tp1ex11.png> <./images/tp1re11.png (PNG copy)>]
+<images/tp1ex12.png, id=126, 761.84625pt x 211.54031pt>
+File: images/tp1ex12.png Graphic file (type png)
+<use images/tp1ex12.png>
+Package pdftex.def Info: images/tp1ex12.png  used on input line 236.
+(pdftex.def)             Requested size: 318.66948pt x 88.48157pt.
+<images/tp1re12.png, id=127, 655.44875pt x 191.71625pt>
+File: images/tp1re12.png Graphic file (type png)
+<use images/tp1re12.png>
+Package pdftex.def Info: images/tp1re12.png  used on input line 243.
+(pdftex.def)             Requested size: 318.66948pt x 93.21043pt.
+<images/tp1ex13.png, id=128, 719.68875pt x 188.95593pt>
+File: images/tp1ex13.png Graphic file (type png)
+<use images/tp1ex13.png>
+Package pdftex.def Info: images/tp1ex13.png  used on input line 256.
+(pdftex.def)             Requested size: 318.66948pt x 83.66849pt.
+<images/tp1re13.png, id=129, 814.04124pt x 191.71625pt>
+File: images/tp1re13.png Graphic file (type png)
+<use images/tp1re13.png>
+Package pdftex.def Info: images/tp1re13.png  used on input line 263.
+(pdftex.def)             Requested size: 318.66948pt x 75.04987pt.
+ [20 <./images/tp1ex12.png> <./images/tp1re12.png (PNG copy)> <./images/tp1ex13.png>]
+<images/tp1ex14.png, id=135, 813.79031pt x 143.78719pt>
+File: images/tp1ex14.png Graphic file (type png)
+<use images/tp1ex14.png>
+Package pdftex.def Info: images/tp1ex14.png  used on input line 277.
+(pdftex.def)             Requested size: 318.66948pt x 56.30495pt.
+<images/tp1re14.png, id=136, 755.82375pt x 114.4275pt>
+File: images/tp1re14.png Graphic file (type png)
+<use images/tp1re14.png>
+Package pdftex.def Info: images/tp1re14.png  used on input line 284.
+(pdftex.def)             Requested size: 318.66948pt x 48.2443pt.
+) (./tp3.tex [21 <./images/tp1re13.png (PNG copy)> <./images/tp1ex14.png> <./images/tp1re14.png (PNG copy)>]
+Chapitre 4.
+<images/tp2ex1.png, id=141, 449.17813pt x 98.3675pt>
+File: images/tp2ex1.png Graphic file (type png)
+<use images/tp2ex1.png>
+Package pdftex.def Info: images/tp2ex1.png  used on input line 16.
+(pdftex.def)             Requested size: 318.66948pt x 69.78885pt.
+<images/tp2re1.png, id=142, 258.9675pt x 96.36pt>
+File: images/tp2re1.png Graphic file (type png)
+<use images/tp2re1.png>
+Package pdftex.def Info: images/tp2re1.png  used on input line 23.
+(pdftex.def)             Requested size: 318.66948pt x 118.58676pt.
+[22
+
+ <./images/tp2ex1.png>]
+<images/tp2ex2.png, id=147, 368.87813pt x 82.80937pt>
+File: images/tp2ex2.png Graphic file (type png)
+<use images/tp2ex2.png>
+Package pdftex.def Info: images/tp2ex2.png  used on input line 36.
+(pdftex.def)             Requested size: 318.66948pt x 71.53813pt.
+<images/tp2re2.png, id=148, 298.11375pt x 69.25874pt>
+File: images/tp2re2.png Graphic file (type png)
+<use images/tp2re2.png>
+Package pdftex.def Info: images/tp2re2.png  used on input line 43.
+(pdftex.def)             Requested size: 318.66948pt x 74.03847pt.
+<images/tp2ex3.png, id=149, 327.2225pt x 72.77188pt>
+File: images/tp2ex3.png Graphic file (type png)
+<use images/tp2ex3.png>
+Package pdftex.def Info: images/tp2ex3.png  used on input line 56.
+(pdftex.def)             Requested size: 318.66948pt x 70.86955pt.
+ [23 <./images/tp2re1.png (PNG copy)> <./images/tp2ex2.png> <./images/tp2re2.png (PNG copy)>]
+<images/tp2re3.png, id=154, 530.98375pt x 73.27374pt>
+File: images/tp2re3.png Graphic file (type png)
+<use images/tp2re3.png>
+Package pdftex.def Info: images/tp2re3.png  used on input line 63.
+(pdftex.def)             Requested size: 318.66948pt x 43.97575pt.
+<images/tp2ex4.png, id=155, 453.695pt x 93.34875pt>
+File: images/tp2ex4.png Graphic file (type png)
+<use images/tp2ex4.png>
+Package pdftex.def Info: images/tp2ex4.png  used on input line 76.
+(pdftex.def)             Requested size: 318.66948pt x 65.56729pt.
+<images/tp2re4.png, id=156, 351.3125pt x 70.2625pt>
+File: images/tp2re4.png Graphic file (type png)
+<use images/tp2re4.png>
+Package pdftex.def Info: images/tp2re4.png  used on input line 83.
+(pdftex.def)             Requested size: 318.66948pt x 63.73846pt.
+ [24 <./images/tp2ex3.png> <./images/tp2re3.png (PNG copy)> <./images/tp2ex4.png> <./images/tp2re4.png (PNG copy)>]
+<images/tp2ex5.png, id=163, 498.36188pt x 87.82813pt>
+File: images/tp2ex5.png Graphic file (type png)
+<use images/tp2ex5.png>
+Package pdftex.def Info: images/tp2ex5.png  used on input line 96.
+(pdftex.def)             Requested size: 318.66948pt x 56.16154pt.
+<images/tp2re5.png, id=164, 331.2375pt x 68.255pt>
+File: images/tp2re5.png Graphic file (type png)
+<use images/tp2re5.png>
+Package pdftex.def Info: images/tp2re5.png  used on input line 103.
+(pdftex.def)             Requested size: 318.66948pt x 65.66777pt.
+<images/tp2ex6.png, id=165, 370.88562pt x 101.37875pt>
+File: images/tp2ex6.png Graphic file (type png)
+<use images/tp2ex6.png>
+Package pdftex.def Info: images/tp2ex6.png  used on input line 116.
+(pdftex.def)             Requested size: 318.66948pt x 87.10667pt.
+<images/tp2re6.png, id=166, 444.66125pt x 98.3675pt>
+File: images/tp2re6.png Graphic file (type png)
+<use images/tp2re6.png>
+Package pdftex.def Info: images/tp2re6.png  used on input line 123.
+(pdftex.def)             Requested size: 318.66948pt x 70.4958pt.
+ [25 <./images/tp2ex5.png> <./images/tp2re5.png (PNG copy)> <./images/tp2ex6.png>]
+<images/tp2ex7.png, id=172, 457.71pt x 179.67125pt>
+File: images/tp2ex7.png Graphic file (type png)
+<use images/tp2ex7.png>
+Package pdftex.def Info: images/tp2ex7.png  used on input line 136.
+(pdftex.def)             Requested size: 318.66948pt x 125.09732pt.
+<images/tp2re7.png, id=173, 438.63875pt x 222.8325pt>
+File: images/tp2re7.png Graphic file (type png)
+<use images/tp2re7.png>
+Package pdftex.def Info: images/tp2re7.png  used on input line 143.
+(pdftex.def)             Requested size: 318.66948pt x 161.89113pt.
+ [26 <./images/tp2re6.png (PNG copy)> <./images/tp2ex7.png> <./images/tp2re7.png (PNG copy)>]
+<images/tp2ex8.png, id=178, 678.28406pt x 250.68657pt>
+File: images/tp2ex8.png Graphic file (type png)
+<use images/tp2ex8.png>
+Package pdftex.def Info: images/tp2ex8.png  used on input line 156.
+(pdftex.def)             Requested size: 318.66948pt x 117.7768pt.
+<images/tp2re8.png, id=179, 460.72125pt x 162.6075pt>
+File: images/tp2re8.png Graphic file (type png)
+<use images/tp2re8.png>
+Package pdftex.def Info: images/tp2re8.png  used on input line 163.
+(pdftex.def)             Requested size: 318.66948pt x 112.46974pt.
+<images/tp2ex9.png, id=180, 457.71pt x 110.4125pt>
+File: images/tp2ex9.png Graphic file (type png)
+<use images/tp2ex9.png>
+Package pdftex.def Info: images/tp2ex9.png  used on input line 176.
+(pdftex.def)             Requested size: 318.66948pt x 76.87544pt.
+ [27 <./images/tp2ex8.png> <./images/tp2re8.png (PNG copy)>]
+<images/tp2re9.png, id=185, 350.30875pt x 68.255pt>
+File: images/tp2re9.png Graphic file (type png)
+<use images/tp2re9.png>
+Package pdftex.def Info: images/tp2re9.png  used on input line 183.
+(pdftex.def)             Requested size: 318.66948pt x 62.09442pt.
+<images/tp2ex10.png, id=186, 521.44812pt x 82.80937pt>
+File: images/tp2ex10.png Graphic file (type png)
+<use images/tp2ex10.png>
+Package pdftex.def Info: images/tp2ex10.png  used on input line 196.
+(pdftex.def)             Requested size: 318.66948pt x 50.60713pt.
+<images/tp2re10.png, id=187, 400.49625pt x 67.25125pt>
+File: images/tp2re10.png Graphic file (type png)
+<use images/tp2re10.png>
+Package pdftex.def Info: images/tp2re10.png  used on input line 203.
+(pdftex.def)             Requested size: 318.66948pt x 53.51372pt.
+ [28 <./images/tp2ex9.png> <./images/tp2re9.png (PNG copy)> <./images/tp2ex10.png> <./images/tp2re10.png (PNG copy)>]
+<images/tp2ex11.png, id=193, 417.05812pt x 255.95625pt>
+File: images/tp2ex11.png Graphic file (type png)
+<use images/tp2ex11.png>
+Package pdftex.def Info: images/tp2ex11.png  used on input line 216.
+(pdftex.def)             Requested size: 318.66948pt x 195.58327pt.
+<images/tp2re11.png, id=194, 581.17125pt x 67.25125pt>
+File: images/tp2re11.png Graphic file (type png)
+<use images/tp2re11.png>
+Package pdftex.def Info: images/tp2re11.png  used on input line 223.
+(pdftex.def)             Requested size: 318.66948pt x 36.87541pt.
+<images/tp2ex12.png, id=195, 515.42563pt x 158.5925pt>
+File: images/tp2ex12.png Graphic file (type png)
+<use images/tp2ex12.png>
+Package pdftex.def Info: images/tp2ex12.png  used on input line 236.
+(pdftex.def)             Requested size: 318.66948pt x 98.05528pt.
+ [29{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <./images/tp2ex11.png> <./images/tp2re11.png (PNG copy)>]
+<images/tp2re12.png, id=201, 673.51625pt x 160.6pt>
+File: images/tp2re12.png Graphic file (type png)
+<use images/tp2re12.png>
+Package pdftex.def Info: images/tp2re12.png  used on input line 243.
+(pdftex.def)             Requested size: 318.66948pt x 75.98682pt.
+) (./tp4.tex [30 <./images/tp2ex12.png> <./images/tp2re12.png (PNG copy)>]
+Chapitre 5.
+<images/tp3ex1.png, id=207, 456.20438pt x 123.96312pt>
+File: images/tp3ex1.png Graphic file (type png)
+<use images/tp3ex1.png>
+Package pdftex.def Info: images/tp3ex1.png  used on input line 20.
+(pdftex.def)             Requested size: 318.66948pt x 86.59389pt.
+<images/tp3re1.png, id=208, 499.8675pt x 60.225pt>
+File: images/tp3re1.png Graphic file (type png)
+<use images/tp3re1.png>
+Package pdftex.def Info: images/tp3re1.png  used on input line 27.
+(pdftex.def)             Requested size: 318.66948pt x 38.39497pt.
+[31
+
+ <./images/tp3ex1.png>]
+<images/tp3ex2.png, id=213, 437.13312pt x 96.36pt>
+File: images/tp3ex2.png Graphic file (type png)
+<use images/tp3ex2.png>
+Package pdftex.def Info: images/tp3ex2.png  used on input line 40.
+(pdftex.def)             Requested size: 318.66948pt x 70.24661pt.
+<images/tp3re2.png, id=214, 248.93pt x 81.30376pt>
+File: images/tp3re2.png Graphic file (type png)
+<use images/tp3re2.png>
+Package pdftex.def Info: images/tp3re2.png  used on input line 47.
+(pdftex.def)             Requested size: 318.66948pt x 104.09076pt.
+<images/tp3ex3.png, id=215, 534.99875pt x 173.64874pt>
+File: images/tp3ex3.png Graphic file (type png)
+<use images/tp3ex3.png>
+Package pdftex.def Info: images/tp3ex3.png  used on input line 60.
+(pdftex.def)             Requested size: 318.66948pt x 103.43753pt.
+ [32 <./images/tp3re1.png (PNG copy)> <./images/tp3ex2.png> <./images/tp3re2.png (PNG copy)>]
+<images/tp3re3.png, id=220, 393.47pt x 61.22874pt>
+File: images/tp3re3.png Graphic file (type png)
+<use images/tp3re3.png>
+Package pdftex.def Info: images/tp3re3.png  used on input line 67.
+(pdftex.def)             Requested size: 318.66948pt x 49.58846pt.
+<images/tp3ex4.png, id=221, 455.20062pt x 141.52875pt>
+File: images/tp3ex4.png Graphic file (type png)
+<use images/tp3ex4.png>
+Package pdftex.def Info: images/tp3ex4.png  used on input line 82.
+(pdftex.def)             Requested size: 318.66948pt x 99.08023pt.
+<images/tp3re4.png, id=222, 388.45125pt x 58.2175pt>
+File: images/tp3re4.png Graphic file (type png)
+<use images/tp3re4.png>
+Package pdftex.def Info: images/tp3re4.png  used on input line 89.
+(pdftex.def)             Requested size: 318.66948pt x 47.75996pt.
+ [33 <./images/tp3ex3.png> <./images/tp3re3.png (PNG copy)> <./images/tp3ex4.png> <./images/tp3re4.png (PNG copy)>]
+<images/tp3ex5.png, id=228, 372.39125pt x 53.19875pt>
+File: images/tp3ex5.png Graphic file (type png)
+<use images/tp3ex5.png>
+Package pdftex.def Info: images/tp3ex5.png  used on input line 102.
+(pdftex.def)             Requested size: 318.66948pt x 45.52597pt.
+<images/tp3re5.png, id=229, 380.42125pt x 291.0875pt>
+File: images/tp3re5.png Graphic file (type png)
+<use images/tp3re5.png>
+Package pdftex.def Info: images/tp3re5.png  used on input line 109.
+(pdftex.def)             Requested size: 318.66948pt x 243.84558pt.
+<images/tp3ex6.png, id=230, 453.695pt x 108.405pt>
+File: images/tp3ex6.png Graphic file (type png)
+<use images/tp3ex6.png>
+Package pdftex.def Info: images/tp3ex6.png  used on input line 122.
+(pdftex.def)             Requested size: 318.66948pt x 76.14267pt.
+ [34 <./images/tp3ex5.png> <./images/tp3re5.png (PNG copy)>]
+<images/tp3re6.png, id=235, 393.47pt x 59.22125pt>
+File: images/tp3re6.png Graphic file (type png)
+<use images/tp3re6.png>
+Package pdftex.def Info: images/tp3re6.png  used on input line 129.
+(pdftex.def)             Requested size: 318.66948pt x 47.9626pt.
+<images/tp3ex7.png, id=236, 420.57124pt x 81.80562pt>
+File: images/tp3ex7.png Graphic file (type png)
+<use images/tp3ex7.png>
+Package pdftex.def Info: images/tp3ex7.png  used on input line 142.
+(pdftex.def)             Requested size: 318.66948pt x 61.98566pt.
+<images/tp3re7.png, id=237, 367.3725pt x 61.22874pt>
+File: images/tp3re7.png Graphic file (type png)
+<use images/tp3re7.png>
+Package pdftex.def Info: images/tp3re7.png  used on input line 149.
+(pdftex.def)             Requested size: 318.66948pt x 53.11534pt.
+ [35 <./images/tp3ex6.png> <./images/tp3re6.png (PNG copy)> <./images/tp3ex7.png> <./images/tp3re7.png (PNG copy)>]
+<images/tp3ex8.png, id=243, 480.79625pt x 111.41624pt>
+File: images/tp3ex8.png Graphic file (type png)
+<use images/tp3ex8.png>
+Package pdftex.def Info: images/tp3ex8.png  used on input line 162.
+(pdftex.def)             Requested size: 318.66948pt x 73.84775pt.
+<images/tp3re8.png, id=244, 437.635pt x 83.31125pt>
+File: images/tp3re8.png Graphic file (type png)
+<use images/tp3re8.png>
+Package pdftex.def Info: images/tp3re8.png  used on input line 169.
+(pdftex.def)             Requested size: 318.66948pt x 60.66414pt.
+<images/tp3ex9.png, id=245, 549.55313pt x 154.07562pt>
+File: images/tp3ex9.png Graphic file (type png)
+<use images/tp3ex9.png>
+Package pdftex.def Info: images/tp3ex9.png  used on input line 184.
+(pdftex.def)             Requested size: 318.66948pt x 89.34511pt.
+<images/tp3re9.png, id=246, 400.49625pt x 57.21375pt>
+File: images/tp3re9.png Graphic file (type png)
+<use images/tp3re9.png>
+Package pdftex.def Info: images/tp3re9.png  used on input line 191.
+(pdftex.def)             Requested size: 318.66948pt x 45.5266pt.
+ [36 <./images/tp3ex8.png> <./images/tp3re8.png (PNG copy)> <./images/tp3ex9.png>]
+<images/tp3ex10.png, id=253, 432.61626pt x 211.28937pt>
+File: images/tp3ex10.png Graphic file (type png)
+<use images/tp3ex10.png>
+Package pdftex.def Info: images/tp3ex10.png  used on input line 208.
+(pdftex.def)             Requested size: 318.66948pt x 155.6424pt.
+<images/tp3re10.png, id=254, 436.63126pt x 61.22874pt>
+File: images/tp3re10.png Graphic file (type png)
+<use images/tp3re10.png>
+Package pdftex.def Info: images/tp3re10.png  used on input line 215.
+(pdftex.def)             Requested size: 318.66948pt x 44.68726pt.
+<images/tp3ex11.png, id=255, 407.02063pt x 54.70438pt>
+File: images/tp3ex11.png Graphic file (type png)
+<use images/tp3ex11.png>
+Package pdftex.def Info: images/tp3ex11.png  used on input line 228.
+(pdftex.def)             Requested size: 318.66948pt x 42.83116pt.
+ [37 <./images/tp3re9.png (PNG copy)> <./images/tp3ex10.png> <./images/tp3re10.png (PNG copy)>]
+<images/tp3re11.png, id=260, 361.35pt x 188.705pt>
+File: images/tp3re11.png Graphic file (type png)
+<use images/tp3re11.png>
+Package pdftex.def Info: images/tp3re11.png  used on input line 235.
+(pdftex.def)             Requested size: 318.66948pt x 166.41794pt.
+<images/tp3ex13.png, id=261, 454.69875pt x 141.52875pt>
+File: images/tp3ex13.png Graphic file (type png)
+<use images/tp3ex13.png>
+Package pdftex.def Info: images/tp3ex13.png  used on input line 248.
+(pdftex.def)             Requested size: 318.66948pt x 99.19037pt.
+<images/tp3re13.png, id=262, 368.37625pt x 82.3075pt>
+File: images/tp3re13.png Graphic file (type png)
+<use images/tp3re13.png>
+Package pdftex.def Info: images/tp3re13.png  used on input line 255.
+(pdftex.def)             Requested size: 318.66948pt x 71.20126pt.
+ [38 <./images/tp3ex11.png> <./images/tp3re11.png (PNG copy)> <./images/tp3ex13.png>]
+<images/tp3ex14.png, id=268, 465.74pt x 98.3675pt>
+File: images/tp3ex14.png Graphic file (type png)
+<use images/tp3ex14.png>
+Package pdftex.def Info: images/tp3ex14.png  used on input line 270.
+(pdftex.def)             Requested size: 318.66948pt x 67.30775pt.
+<images/tp3re14.png, id=269, 385.44pt x 56.21pt>
+File: images/tp3re14.png Graphic file (type png)
+<use images/tp3re14.png>
+Package pdftex.def Info: images/tp3re14.png  used on input line 277.
+(pdftex.def)             Requested size: 318.66948pt x 46.47244pt.
+) (./tp5.tex [39 <./images/tp3re13.png (PNG copy)> <./images/tp3ex14.png> <./images/tp3re14.png (PNG copy)>]
+Chapitre 6.
+[40
+
+]
+<images/tp4tp1ex1.png, id=277, 808.01875pt x 514.92375pt>
+File: images/tp4tp1ex1.png Graphic file (type png)
+<use images/tp4tp1ex1.png>
+Package pdftex.def Info: images/tp4tp1ex1.png  used on input line 26.
+(pdftex.def)             Requested size: 318.66948pt x 203.07443pt.
+<images/tp4tp1re1.png, id=278, 640.3925pt x 319.1925pt>
+File: images/tp4tp1re1.png Graphic file (type png)
+<use images/tp4tp1re1.png>
+Package pdftex.def Info: images/tp4tp1re1.png  used on input line 33.
+(pdftex.def)             Requested size: 318.66948pt x 158.83606pt.
+ [41 <./images/tp4tp1ex1.png> <./images/tp4tp1re1.png (PNG copy)>]
+<images/tp4tp1ex2.png, id=282, 714.67pt x 567.11874pt>
+File: images/tp4tp1ex2.png Graphic file (type png)
+<use images/tp4tp1ex2.png>
+Package pdftex.def Info: images/tp4tp1ex2.png  used on input line 55.
+(pdftex.def)             Requested size: 318.66948pt x 252.87328pt.
+<images/tp4tp1re2.png, id=283, 711.65875pt x 212.795pt>
+File: images/tp4tp1re2.png Graphic file (type png)
+<use images/tp4tp1re2.png>
+Package pdftex.def Info: images/tp4tp1re2.png  used on input line 62.
+(pdftex.def)             Requested size: 318.66948pt x 95.28604pt.
+ [42 <./images/tp4tp1ex2.png> <./images/tp4tp1re2.png (PNG copy)>]
+<images/tp4tp1ex3.png, id=288, 791.20593pt x 375.65344pt>
+File: images/tp4tp1ex3.png Graphic file (type png)
+<use images/tp4tp1ex3.png>
+Package pdftex.def Info: images/tp4tp1ex3.png  used on input line 85.
+(pdftex.def)             Requested size: 318.66948pt x 151.30193pt.
+<images/tp4tp1re3.png, id=289, 1047.915pt x 217.81375pt>
+File: images/tp4tp1re3.png Graphic file (type png)
+<use images/tp4tp1re3.png>
+Package pdftex.def Info: images/tp4tp1re3.png  used on input line 92.
+(pdftex.def)             Requested size: 318.66948pt x 66.23534pt.
+ [43 <./images/tp4tp1ex3.png> <./images/tp4tp1re3.png (PNG copy)>]
+<images/tp4tp1ex4.png, id=294, 767.86874pt x 328.22626pt>
+File: images/tp4tp1ex4.png Graphic file (type png)
+<use images/tp4tp1ex4.png>
+Package pdftex.def Info: images/tp4tp1ex4.png  used on input line 112.
+(pdftex.def)             Requested size: 318.66948pt x 136.21635pt.
+<images/tp4tp1re4.png, id=295, 661.47125pt x 162.6075pt>
+File: images/tp4tp1re4.png Graphic file (type png)
+<use images/tp4tp1re4.png>
+Package pdftex.def Info: images/tp4tp1re4.png  used on input line 119.
+(pdftex.def)             Requested size: 318.66948pt x 78.33604pt.
+ [44 <./images/tp4tp1ex4.png> <./images/tp4tp1re4.png (PNG copy)>]
+<images/tp4tp2ex1.png, id=300, 785.93625pt x 367.3725pt>
+File: images/tp4tp2ex1.png Graphic file (type png)
+<use images/tp4tp2ex1.png>
+Package pdftex.def Info: images/tp4tp2ex1.png  used on input line 144.
+(pdftex.def)             Requested size: 318.66948pt x 148.95882pt.
+<images/tp4tp2re1.png, id=301, 494.84875pt x 214.8025pt>
+File: images/tp4tp2re1.png Graphic file (type png)
+<use images/tp4tp2re1.png>
+Package pdftex.def Info: images/tp4tp2re1.png  used on input line 151.
+(pdftex.def)             Requested size: 318.66948pt x 138.3253pt.
+ [45 <./images/tp4tp2ex1.png>]
+<images/tp4tp2ex2.png, id=305, 768.8725pt x 338.26375pt>
+File: images/tp4tp2ex2.png Graphic file (type png)
+<use images/tp4tp2ex2.png>
+Package pdftex.def Info: images/tp4tp2ex2.png  used on input line 170.
+(pdftex.def)             Requested size: 318.66948pt x 140.20134pt.
+<images/tp4tp2re2.png, id=306, 540.0175pt x 215.80624pt>
+File: images/tp4tp2re2.png Graphic file (type png)
+<use images/tp4tp2re2.png>
+Package pdftex.def Info: images/tp4tp2re2.png  used on input line 177.
+(pdftex.def)             Requested size: 318.66948pt x 127.35092pt.
+ [46 <./images/tp4tp2re1.png (PNG copy)> <./images/tp4tp2ex2.png>]
+<images/tp4tp2ex3.png, id=310, 823.075pt x 430.60875pt>
+File: images/tp4tp2ex3.png Graphic file (type png)
+<use images/tp4tp2ex3.png>
+Package pdftex.def Info: images/tp4tp2ex3.png  used on input line 197.
+(pdftex.def)             Requested size: 318.66948pt x 166.7146pt.
+<images/tp4tp2re3.png, id=311, 553.06625pt x 183.68625pt>
+File: images/tp4tp2re3.png Graphic file (type png)
+<use images/tp4tp2re3.png>
+Package pdftex.def Info: images/tp4tp2re3.png  used on input line 204.
+(pdftex.def)             Requested size: 318.66948pt x 105.83737pt.
+ [47 <./images/tp4tp2re2.png (PNG copy)> <./images/tp4tp2ex3.png>]
+<images/tp4tp3ex1.png, id=315, 808.01875pt x 265.99374pt>
+File: images/tp4tp3ex1.png Graphic file (type png)
+<use images/tp4tp3ex1.png>
+Package pdftex.def Info: images/tp4tp3ex1.png  used on input line 227.
+(pdftex.def)             Requested size: 318.66948pt x 104.902pt.
+<images/tp4tp3re1.png, id=316, 774.895pt x 185.69376pt>
+File: images/tp4tp3re1.png Graphic file (type png)
+<use images/tp4tp3re1.png>
+Package pdftex.def Info: images/tp4tp3re1.png  used on input line 234.
+(pdftex.def)             Requested size: 318.66948pt x 76.36444pt.
+ [48 <./images/tp4tp2re3.png (PNG copy)> <./images/tp4tp3ex1.png>]
+<images/tp4tp3ex2.png, id=321, 780.9175pt x 255.95625pt>
+File: images/tp4tp3ex2.png Graphic file (type png)
+<use images/tp4tp3ex2.png>
+Package pdftex.def Info: images/tp4tp3ex2.png  used on input line 253.
+(pdftex.def)             Requested size: 318.66948pt x 104.44672pt.
+<images/tp4tp3re2.png, id=322, 594.22pt x 188.705pt>
+File: images/tp4tp3re2.png Graphic file (type png)
+<use images/tp4tp3re2.png>
+Package pdftex.def Info: images/tp4tp3re2.png  used on input line 260.
+(pdftex.def)             Requested size: 318.66948pt x 101.20236pt.
+ [49 <./images/tp4tp3re1.png (PNG copy)> <./images/tp4tp3ex2.png>]
+<images/tp4tp3ex3.png, id=327, 791.95876pt x 180.675pt>
+File: images/tp4tp3ex3.png Graphic file (type png)
+<use images/tp4tp3ex3.png>
+Package pdftex.def Info: images/tp4tp3ex3.png  used on input line 279.
+(pdftex.def)             Requested size: 318.66948pt x 72.70154pt.
+<images/tp4tp3re3.png, id=328, 674.52pt x 134.5025pt>
+File: images/tp4tp3re3.png Graphic file (type png)
+<use images/tp4tp3re3.png>
+Package pdftex.def Info: images/tp4tp3re3.png  used on input line 286.
+(pdftex.def)             Requested size: 318.66948pt x 63.54454pt.
+ [50 <./images/tp4tp3re2.png (PNG copy)> <./images/tp4tp3ex3.png> <./images/tp4tp3re3.png (PNG copy)>]
+<images/tp4tp4ex1.png, id=332, 674.52pt x 401.5pt>
+File: images/tp4tp4ex1.png Graphic file (type png)
+<use images/tp4tp4ex1.png>
+Package pdftex.def Info: images/tp4tp4ex1.png  used on input line 320.
+(pdftex.def)             Requested size: 318.66948pt x 189.68524pt.
+ [51]
+<images/tp4tp4re1.png, id=336, 1088.065pt x 581.17125pt>
+File: images/tp4tp4re1.png Graphic file (type png)
+<use images/tp4tp4re1.png>
+Package pdftex.def Info: images/tp4tp4re1.png  used on input line 327.
+(pdftex.def)             Requested size: 318.66948pt x 170.21138pt.
+ [52 <./images/tp4tp4ex1.png> <./images/tp4tp4re1.png (PNG copy)>]
+<images/tp4tp4ex2.png, id=340, 795.97375pt x 427.5975pt>
+File: images/tp4tp4ex2.png Graphic file (type png)
+<use images/tp4tp4ex2.png>
+Package pdftex.def Info: images/tp4tp4ex2.png  used on input line 348.
+(pdftex.def)             Requested size: 318.66948pt x 171.18604pt.
+<images/tp4tp4re2.png, id=341, 1169.36874pt x 163.61125pt>
+File: images/tp4tp4re2.png Graphic file (type png)
+<use images/tp4tp4re2.png>
+Package pdftex.def Info: images/tp4tp4re2.png  used on input line 355.
+(pdftex.def)             Requested size: 318.66948pt x 44.58504pt.
+ [53 <./images/tp4tp4ex2.png> <./images/tp4tp4re2.png (PNG copy)>]
+<images/tp4tp4ex3.png, id=345, 675.52374pt x 334.24875pt>
+File: images/tp4tp4ex3.png Graphic file (type png)
+<use images/tp4tp4ex3.png>
+Package pdftex.def Info: images/tp4tp4ex3.png  used on input line 377.
+(pdftex.def)             Requested size: 318.66948pt x 157.67834pt.
+<images/tp4tp4re3.png, id=346, 1225.57875pt x 242.9075pt>
+File: images/tp4tp4re3.png Graphic file (type png)
+<use images/tp4tp4re3.png>
+Package pdftex.def Info: images/tp4tp4re3.png  used on input line 384.
+(pdftex.def)             Requested size: 318.66948pt x 63.15816pt.
+ [54 <./images/tp4tp4ex3.png> <./images/tp4tp4re3.png (PNG copy)>]
+<images/tp4tp4ex4.png, id=351, 770.88pt x 744.7825pt>
+File: images/tp4tp4ex4.png Graphic file (type png)
+<use images/tp4tp4ex4.png>
+Package pdftex.def Info: images/tp4tp4ex4.png  used on input line 406.
+(pdftex.def)             Requested size: 318.66948pt x 307.87434pt.
+<images/tp4tp4re4.png, id=352, 644.4075pt x 239.89626pt>
+File: images/tp4tp4re4.png Graphic file (type png)
+<use images/tp4tp4re4.png>
+Package pdftex.def Info: images/tp4tp4re4.png  used on input line 413.
+(pdftex.def)             Requested size: 318.66948pt x 118.63736pt.
+ [55 <./images/tp4tp4ex4.png> <./images/tp4tp4re4.png (PNG copy)>]
+<images/tp4tp5ex1.png, id=356, 771.88374pt x 250.9375pt>
+File: images/tp4tp5ex1.png Graphic file (type png)
+<use images/tp4tp5ex1.png>
+Package pdftex.def Info: images/tp4tp5ex1.png  used on input line 436.
+(pdftex.def)             Requested size: 318.66948pt x 103.59723pt.
+<images/tp4tp5re1.png, id=357, 405.515pt x 107.40125pt>
+File: images/tp4tp5re1.png Graphic file (type png)
+<use images/tp4tp5re1.png>
+Package pdftex.def Info: images/tp4tp5re1.png  used on input line 443.
+(pdftex.def)             Requested size: 318.66948pt x 84.40192pt.
+ [56 <./images/tp4tp5ex1.png> <./images/tp4tp5re1.png (PNG copy)>]
+<images/tp4tp5ex2.png, id=361, 773.89125pt x 373.395pt>
+File: images/tp4tp5ex2.png Graphic file (type png)
+<use images/tp4tp5ex2.png>
+Package pdftex.def Info: images/tp4tp5ex2.png  used on input line 463.
+(pdftex.def)             Requested size: 318.66948pt x 153.75385pt.
+<images/tp4tp5re2.png, id=362, 843.15pt x 160.6pt>
+File: images/tp4tp5re2.png Graphic file (type png)
+<use images/tp4tp5re2.png>
+Package pdftex.def Info: images/tp4tp5re2.png  used on input line 470.
+(pdftex.def)             Requested size: 318.66948pt x 60.70024pt.
+ [57 <./images/tp4tp5ex2.png> <./images/tp4tp5re2.png (PNG copy)>]
+<images/tp4tp5ex3.png, id=366, 767.86874pt x 454.69875pt>
+File: images/tp4tp5ex3.png Graphic file (type png)
+<use images/tp4tp5ex3.png>
+Package pdftex.def Info: images/tp4tp5ex3.png  used on input line 490.
+(pdftex.def)             Requested size: 318.66948pt x 188.7034pt.
+<images/tp4tp5re3.png, id=367, 452.69125pt x 239.89626pt>
+File: images/tp4tp5re3.png Graphic file (type png)
+<use images/tp4tp5re3.png>
+Package pdftex.def Info: images/tp4tp5re3.png  used on input line 497.
+(pdftex.def)             Requested size: 318.66948pt x 168.8743pt.
+ [58 <./images/tp4tp5ex3.png>]) (./conclusion.tex [59 <./images/tp4tp5re3.png (PNG copy)>]) [60
+
+] (./main.aux)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 5978 strings out of 466967
+ 109137 string characters out of 5407703
+ 525437 words of memory out of 5000000
+ 35380 multiletter control sequences out of 15000+600000
+ 637203 words of font info for 55 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 57i,7n,65p,561b,385s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1440.pfb>
+Output written on main.pdf (61 pages, 3104310 bytes).
+PDF statistics:
+ 435 PDF objects out of 1000 (max. 8388607)
+ 178 compressed objects within 2 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 606 words of extra memory for PDF output out of 10000 (max. 10000000)
+

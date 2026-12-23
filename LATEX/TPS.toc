@@ -1,0 +1,87 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Remerciements}{1}{}%
+\contentsline {chapter}{Résumé}{2}{}%
+\contentsline {chapter}{\numberline {1}Introduction générale}{1}{}%
+\contentsline {section}{\numberline {1.1}Contexte général}{1}{}%
+\contentsline {section}{\numberline {1.2}Présentation du module}{1}{}%
+\contentsline {section}{\numberline {1.3}Objectifs des travaux pratiques}{2}{}%
+\contentsline {section}{\numberline {1.4}Organisation du rapport}{2}{}%
+\contentsline {chapter}{\numberline {2}TP1 : Les bases de la programmation en Python}{3}{}%
+\contentsline {section}{\numberline {2.1}Présentation du TP1}{3}{}%
+\contentsline {section}{\numberline {2.2}TD01 : Les instructions séquentielles (ADN)}{3}{}%
+\contentsline {subsection}{\numberline {2.2.1}Exercice 1 : Calcul de la concentration d’ADN}{3}{}%
+\contentsline {subsection}{\numberline {2.2.2}Exercice 2 : Masse molaire d’une séquence d’ADN}{4}{}%
+\contentsline {subsection}{\numberline {2.2.3}Exercice 3 : Calcul du pourcentage de GC}{5}{}%
+\contentsline {subsection}{\numberline {2.2.4}Exercice 4 : Conversion du temps d’une expérience}{6}{}%
+\contentsline {chapter}{\numberline {3}TD02 : Les instructions séquentielles}{8}{}%
+\contentsline {subsection}{\numberline {3.0.1}Exercice 1 : Affichage :}{8}{}%
+\contentsline {subsection}{\numberline {3.0.2}Exercice 2 : Variable :}{8}{}%
+\contentsline {subsection}{\numberline {3.0.3}Exercice 3 : Affectation :}{9}{}%
+\contentsline {subsection}{\numberline {3.0.4}Exercice 4 : Lecture d’un entier :}{10}{}%
+\contentsline {subsection}{\numberline {3.0.5}Exercice 5 : Lecture d’une chaîne de caractères :}{10}{}%
+\contentsline {subsection}{\numberline {3.0.6}Exercice 6 : Informations personnelles :}{11}{}%
+\contentsline {subsection}{\numberline {3.0.7}Exercice 7 : Permutation de deux variables :}{12}{}%
+\contentsline {subsection}{\numberline {3.0.8}Exercice 8 : Opérations arithmétiques :}{12}{}%
+\contentsline {subsection}{\numberline {3.0.9}Exercice 9 : Conversion de distance :}{13}{}%
+\contentsline {subsection}{\numberline {3.0.10}Exercice 10 : Conversion de température :}{14}{}%
+\contentsline {subsection}{\numberline {3.0.11}Exercice 11 : Rectangle :}{14}{}%
+\contentsline {subsection}{\numberline {3.0.12}Exercice 12 : Calcul d’une moyenne :}{15}{}%
+\contentsline {subsection}{\numberline {3.0.13}Exercice 13 : Calcul du prix à payer :}{16}{}%
+\contentsline {subsection}{\numberline {3.0.14}Exercice 14 : Conversion de monnaie :}{16}{}%
+\contentsline {chapter}{\numberline {4}TP03 : Programmation en langage Python}{18}{}%
+\contentsline {subsection}{\numberline {4.0.1}Présentation du TP2}{18}{}%
+\contentsline {subsection}{\numberline {4.0.2}Exercice 1 :}{18}{}%
+\contentsline {subsection}{\numberline {4.0.3}Exercice 2 :}{19}{}%
+\contentsline {subsection}{\numberline {4.0.4}Exercice 3 :}{20}{}%
+\contentsline {subsection}{\numberline {4.0.5}Exercice 4 :}{20}{}%
+\contentsline {subsection}{\numberline {4.0.6}Exercice 5 :}{21}{}%
+\contentsline {subsection}{\numberline {4.0.7}Exercice 6 :}{22}{}%
+\contentsline {subsection}{\numberline {4.0.8}Exercice 7 :}{22}{}%
+\contentsline {subsection}{\numberline {4.0.9}Exercice 8 :}{23}{}%
+\contentsline {subsection}{\numberline {4.0.10}Exercice 9 :}{24}{}%
+\contentsline {subsection}{\numberline {4.0.11}Exercice 10 :}{25}{}%
+\contentsline {subsection}{\numberline {4.0.12}Exercice 11 :}{26}{}%
+\contentsline {subsection}{\numberline {4.0.13}Exercice 12 :}{27}{}%
+\contentsline {subsection}{\numberline {4.0.14}Conclusion du TP2}{27}{}%
+\contentsline {chapter}{\numberline {5}TP04 : Programmation Python}{28}{}%
+\contentsline {subsection}{\numberline {5.0.1}Présentation du TP3}{28}{}%
+\contentsline {subsection}{\numberline {5.0.2}Exercice 1 : Somme d’une série}{28}{}%
+\contentsline {subsection}{\numberline {5.0.3}Exercice 2 : Puissance par multiplications successives}{29}{}%
+\contentsline {subsection}{\numberline {5.0.4}Exercice 3 : Nombre de chiffres}{30}{}%
+\contentsline {subsection}{\numberline {5.0.5}Exercice 4 : Nombre parfait}{30}{}%
+\contentsline {subsection}{\numberline {5.0.6}Exercice 5 : Table de multiplication}{31}{}%
+\contentsline {subsection}{\numberline {5.0.7}Exercice 6 : Inverser une chaîne}{32}{}%
+\contentsline {subsection}{\numberline {5.0.8}Exercice 7 : Conversion en majuscules}{33}{}%
+\contentsline {subsection}{\numberline {5.0.9}Exercice 8 : Fréquence d’un caractère}{33}{}%
+\contentsline {subsection}{\numberline {5.0.10}Exercice 9 : Palindrome}{34}{}%
+\contentsline {subsection}{\numberline {5.0.11}Exercice 10 : Nombre fort (Strong number)}{35}{}%
+\contentsline {subsection}{\numberline {5.0.12}Exercice 11 : Triangle d’astérisques}{36}{}%
+\contentsline {subsection}{\numberline {5.0.13}Exercice 13 : Nombres premiers}{36}{}%
+\contentsline {subsection}{\numberline {5.0.14}Exercice 14 : Caractères uniques}{37}{}%
+\contentsline {subsection}{\numberline {5.0.15}Conclusion du TP3}{38}{}%
+\contentsline {chapter}{\numberline {6}TP05:Les Structures de données}{39}{}%
+\contentsline {subsection}{\numberline {6.0.1}Présentation du TP5}{39}{}%
+\contentsline {subsection}{\numberline {6.0.2}TP1: Listes}{39}{}%
+\contentsline {subsubsection}{Exercice 1 : Gestion des températures }{39}{}%
+\contentsline {subsubsection}{Exercice 2 : Gestion des mesures cardiaques }{41}{}%
+\contentsline {subsubsection}{Exercice 3 : Gestion des équipements biomédicaux }{42}{}%
+\contentsline {subsubsection}{Exercice 4 : Analyse de plusieurs mesures }{43}{}%
+\contentsline {subsection}{\numberline {6.0.3}TP 2 : Les tuples (Tuples) }{44}{}%
+\contentsline {subsubsection}{Exercice 1 : Informations d' un patient }{44}{}%
+\contentsline {subsubsection}{Exercice 2 : Décomposition des données}{45}{}%
+\contentsline {subsubsection}{Exercice 3 : Comparaison des mesures }{46}{}%
+\contentsline {subsection}{\numberline {6.0.4}TP 3 : Les ensembles (Sets) }{47}{}%
+\contentsline {subsubsection}{Exercice 1 : Patients suivis par deux services }{47}{}%
+\contentsline {subsubsection}{Exercice 2 : Détection des identifiants en double }{48}{}%
+\contentsline {subsubsection}{Exercice 3 : Comparaison des compétences }{49}{}%
+\contentsline {subsection}{\numberline {6.0.5}TP 4 : Les dictionnaires (Dictionaries) }{50}{}%
+\contentsline {subsubsection}{Exercice 1 : Fiche d'un patient }{50}{}%
+\contentsline {subsubsection}{Exercice 2 : Gestion des équipements biomédicaux }{52}{}%
+\contentsline {subsubsection}{Exercice 3 : Suivi des constantes vitales }{53}{}%
+\contentsline {subsubsection}{Exercice 4 : Gestion de plusieurs patients }{54}{}%
+\contentsline {section}{\numberline {6.1} TP 5 : Les chaînes de caractères (Strings) }{56}{}%
+\contentsline {subsection}{\numberline {6.1.1}Exercice 1 : Nettoyage des données }{56}{}%
+\contentsline {subsection}{\numberline {6.1.2}Exercice 2 : Analyse d'un compte rendu biomédical }{57}{}%
+\contentsline {subsection}{\numberline {6.1.3}Exercice 3 :: Analyse d'un texte }{58}{}%
+\contentsline {subsection}{\numberline {6.1.4}Conclusion du TP5}{59}{}%
+\contentsline {chapter}{Conclusion générale}{60}{}%

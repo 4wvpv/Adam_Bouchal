@@ -1,0 +1,508 @@
+\chapter{TP05:Les Structures de données}
+
+\subsection{Présentation du TP5}
+
+Ce cinquième travail pratique a pour objectif d'explorer et de manipuler les principales structures de données intégrées à Python : les listes, les tuples, les ensembles, les dictionnaires ainsi que les méthodes avancées sur les chaînes de caractères. À travers des mises en situation orientées vers le domaine biomédical, il s'agit de choisir et d'utiliser la structure la plus adaptée pour organiser, analyser et traiter des ensembles de données.
+
+\subsection{TP1: Listes}
+\subsubsection{Exercice 1 : Gestion des températures }
+Un dispositif biomédical enregistre la température corporelle d'un patient pendant six heures.\par
+Les températures enregistrées sont :\par
+temperatures = [36.8, 37.1, 37.5, 38.2, 37.9, 37.4] \par
+\textbf{ Travail demandé : }\par
+1. Afficher la liste des températures.\par
+2. Afficher la première et la dernière température. \par
+3. Afficher la température enregistrée à la troisième heure.\par
+4. Ajouter une nouvelle température : 37.2. \par
+5. Modifier la deuxième température par 37.0. \par
+6. Supprimer la température 38.2. \par
+7. Afficher le nombre de températures enregistrées. \par
+8. Calculer la température moyenne. \par
+9. Afficher la température maximale et minimale. \par
+10. Afficher les températures supérieures à 37.5 °C.\par 
+\textbf{solution:}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp1ex1.png}
+    \caption{Exercice 1 : }
+    \label{fig:tp4tp1ex1}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp1re1.png}
+    \caption{ }
+    \label{fig:tp4tp1re1.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 2 : Gestion des mesures cardiaques }
+Un appareil de surveillance enregistre les fréquences cardiaques suivantes (en battements par minute):\par 
+ frequences = [72, 75, 80, 78, 85, 90, 76, 82] \par
+\textbf{ Travail demandé : }\par
+ 1. Afficher toutes les fréquences. \par
+ 2. Ajouter une nouvelle mesure. \par
+ 3. Trier les fréquences par ordre croissant. \par
+ 4. Trier les fréquences par ordre décroissant. \par
+ 5. Compter le nombre de mesures égales à 80. \par
+ 6. Rechercher si la fréquence 90 existe dans la liste.\par 
+ 7. Créer une nouvelle liste contenant uniquement les fréquences supérieures à 80. \par
+ 8. Calculer la moyenne des fréquences. \par
+ \end{flushleft}
+
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp1ex2.png}
+    \caption{Exercice 2 : }
+    \label{fig:tp4tp1ex2}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp1re2.png}
+    \caption{ }
+    \label{fig:tp4tp1re2.}
+\end{figure}
+
+\begin{flushleft}
+\subsubsection{Exercice 3 : Gestion des équipements biomédicaux  }
+Un laboratoire possède les équipements suivants :\par
+ equip = ["ECG", "IRM", "Scanner", "Échographe", "Moniteur multiparamétrique"] \par
+
+\textbf{Travail demandé : }\par
+. Afficher tous les équipements.\par 
+2. Ajouter un équipement : "Défibrillateur". \par
+3. Supprimer "Scanner".\par
+4. Vérifier si "ECG" existe dans la liste.\par
+5. Afficher les équipements dont le nom contient plus de 8 caractères.\par
+6. Afficher le nombre total d'équipements.\par
+7. Copier la liste dans une nouvelle variable.\par 
+8. Afficher les deux listes. \par
+\end{flushleft}
+\textbf{solution:}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp1ex3.png}
+    \caption{Exercice 3 : }
+    \label{fig:tp4tp1ex3}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp1re3.png}
+    \caption{ }
+    \label{fig:tp4tp1re3.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 4 : Analyse de plusieurs mesures }
+On dispose de deux listes contenant les mesures de deux patients :\par
+\texttt{patient\_A = [36.8, 37.2, 37.0, 36.9]}\par
+\texttt{patient\_B = [37.1, 38.0, 37.5, 37.3]} \par
+\textbf{ Travail demandé : }\par
+1. Fusionner les deux listes.\par
+2. Calculer la moyenne des mesures des deux patients. \par
+3. Trouver la valeur maximale. \par
+4. Trouver la valeur minimale.\par
+5. Afficher les mesures supérieures à 37.5. \par
+6. Créer une nouvelle liste contenant les mesures des deux patients triés par ordre croissant. \par
+\end{flushleft}
+\textbf{solution:}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp1ex4.png}
+    \caption{Exercice 4 : }
+    \label{fig:tp4tp1ex4}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp1re4.png}
+    \caption{ }
+    \label{fig:tp4tp1re4.}
+\end{figure}
+
+\begin{flushleft}
+\subsection{TP 2 : Les tuples (Tuples) }
+Objectif : Manipuler les structures de données immuables \par
+\subsubsection{Exercice 1 : Informations d' un patient }
+Un système biomédical stocke les informations de base d'un patient dans un tuple :\par
+patient = ("P001", "Ahmed", 25, 1.75, 70.5)\par
+es informations représentent respectivement : identifiant, nom, âge, taille et poids. \par
+\textbf{Travail demandé : }\par
+1. Afficher le tuple complet.\par
+2. Afficher l'identifiant du patient. \par
+3. Afficher le nom du patient. \par
+4. Afficher son âge. \par
+5. Afficher sa taille et son poids.\par
+6. Afficher le nombre d'éléments du tuple.\par
+7. Vérifier si le nom "Ahmed" existe dans le tuple. \par
+8. Essayer de modifier l'âge du patient. Que constatez-vous ? \par
+\end{flushleft}
+\textbf{solution:}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp2ex1.png}
+    \caption{Exercice 1 : }
+    \label{fig:tp4tp2ex1}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp2re1.png}
+    \caption{ }
+    \label{fig:tp4tp2re1.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 2 : Décomposition des données}
+
+Un appareil ECG retourne les informations suivantes :\par
+ resultat = ("ECG001", "Patient A", 78, "Normal") \par
+\textbf{Travail demandé : }\par
+1. Décomposer le tuple dans quatre variables. \par
+2. Afficher chaque variable séparément. \par
+3. Échanger les valeurs de deux variables en utilisant une affectation multiple.\par
+4. Créer un nouveau tuple contenant l'identifiant, la fréquence et le résultat. \par
+5. Concaténer ce nouveau tuple avec un autre tuple contenant la date de mesure. \par
+ \end{flushleft}
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp2ex2.png}
+    \caption{Exercice 2 : }
+    \label{fig:tp4tp2ex2}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp2re2.png}
+    \caption{ }
+    \label{fig:tp4tp2re2.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 3 : Comparaison des mesures }
+Deux appareils mesurent la fréquence cardiaque d'un patient :\par
+ \texttt{appareil\_1 = (72, 75, 78, 80)}\par
+ \texttt{appareil\_2 = (74, 76, 79, 82)} \par
+ \textbf{Travail demandé : }\par
+ 1. Comparer les deux tuples. \par
+ 2. Créer un troisième tuple contenant toutes les mesures. \par
+
+  3. Afficher les mesures de l'appareil 1 et de l'appareil 2 séparément. \par
+  4. Calculer la moyenne des mesures de chaque appareil. \par
+  5. Déterminer quel appareil possède la moyenne la plus élevée. \par
+ \end{flushleft}
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp2ex3.png}
+    \caption{Exercice 3 : }
+    \label{fig:tp4tp2ex3}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp2re3.png}
+    \caption{ }
+    \label{fig:tp4tp2re3.}
+\end{figure}
+\begin{flushleft}
+\subsection{TP 3 : Les ensembles (Sets) }
+\subsubsection{Exercice 1 : Patients suivis par deux services }
+Deux services hospitaliers suivent des patients :\par
+ \texttt{service\_A = \{"P001", "P002", "P003", "P004", "P005"\}} \par
+ \texttt{service\_B = \{"P003", "P004", "P006", "P007"\}} \par
+ \textbf{Travail demandé : }\par
+ 1. Afficher les patients du service A. \par
+ 2. Afficher les patients du service B. \par
+ 3. Identifier les patients suivis par les deux services. \par
+ 4. Identifier les patients suivis uniquement par le service A. \par
+ 5. Identifier les patients suivis uniquement par le service B.\par
+ 6. Identifier tous les patients suivis par au moins un des deux services.\par
+ 7. Calculer le nombre total de patients distincts.\par
+   Indication : utiliser les opérations intersection(), difference() et union(). \par
+ \end{flushleft}
+\textbf{solution:}\par
+ \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp3ex1.png}
+    \caption{Exercice 1 : }
+    \label{fig:tp4tp3ex1}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp3re1.png}
+    \caption{ }
+    \label{fig:tp4tp3re1.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 2 : Détection des identifiants en double }
+Un système enregistre les identifiants des équipements utilisés dans un laboratoire :\par
+ ID = ["EQ001","EQ002", "EQ003","EQ002","EQ004","EQ001","EQ005", "EQ003"] \par
+ \textbf{ Travail demandé : }\par
+ 1. Convertir la liste en ensemble. \par
+ 2. Afficher les identifiants uniques. \par
+ 3. Déterminer le nombre d'identifiants uniques.\par 
+ 4. Comparer le nombre d'éléments de la liste avec celui de l'ensemble. \par
+ 5. Identifier les identifiants apparaissant plusieurs fois. \par
+ Indication : vous pouvez utiliser une boucle et la méthode count() de la liste. \par
+ \end{flushleft}
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp3ex2.png}
+    \caption{Exercice 2 : }
+    \label{fig:tp4tp3ex2}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp3re2.png}
+    \caption{ }
+    \label{fig:tp4tp3re2.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 3 : Comparaison des compétences  }
+Deux groupes d'étudiants maîtrisent certaines technologies :\par
+ groupe\_A = {"Python", "C", "SQL", "Git"}\par
+  groupe\_B = {"Python", "Java", "SQL", "Linux"} \par
+\textbf{Travail demandé :}\par
+ 1. Afficher les compétences communes.\par
+ 2. Afficher les compétences propres au groupe A.\par
+ 3. Afficher les compétences propres au groupe B.\par
+ 4. Afficher toutes les compétences disponibles. \par
+ 5. Vérifier si le groupe A possède toutes les compétences du groupe B. \par
+\end{flushleft}
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp3ex3.png}
+    \caption{Exercice 3 : }
+    \label{fig:tp4tp3ex3}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp3re3.png}
+    \caption{ }
+    \label{fig:tp4tp3re3.}
+\end{figure}
+\begin{flushleft}
+\subsection{TP 4 : Les dictionnaires (Dictionaries) }
+\subsubsection{Exercice 1 : Fiche d'un patient }
+Créer un dictionnaire représentant un patient avec les informations suivantes :\par
+ • Identifiant : P001 \par
+ • Nom : Ahmed • Âge : 25\par
+ • Taille : 1.75 m \par
+ • Poids : 70.5 kg \par
+ • Groupe sanguin : O+ \par
+   Exemple de départ :\par
+\begin{verbatim}
+patient = {"id": "P001", "nom": "Ahmed", "age": 25,
+          "taille": 1.75, "poids": 70.5,
+          "groupe_sanguin": "O+"}
+\end{verbatim}
+\textbf{Travail demandé : }\par
+1. Afficher le dictionnaire complet.\par
+2. Afficher le nom du patient.\par
+3. Afficher son âge.\par
+4. Afficher son groupe sanguin.\par
+5. Modifier son poids à 72.0. \par
+6. Ajouter une clé "sexe" avec la valeur "M". \par
+7. Supprimer la clé "taille". \par
+8. Afficher toutes les clés. \par
+9. Afficher toutes les valeurs. \par
+10. Parcourir le dictionnaire avec une boucle for.\par 
+\end{flushleft}
+\textbf{solution:}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp4ex1.png}
+    \caption{Exercice 1 : }
+    \label{fig:tp4tp4ex1}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp4re1.png}
+    \caption{ }
+    \label{fig:tp4tp4re1.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 2 : Gestion des équipements biomédicaux }
+Créer un dictionnaire contenant les équipements suivants et leur état :\par
+ equipements = {"ECG001": "Fonctionnel","IRM001": "En maintenance","SCN001": "Fonctionnel","ECH001": "Hors service"} \par
+ \textbf{Travail demandé : }\par
+ 1. Afficher tous les équipements. \par
+ 2. Afficher l'état de l'équipement "IRM001". \par
+ 3. Ajouter un nouvel équipement "DEF001" avec l'état "Fonctionnel". \par
+ 4. Modifier l'état de "ECH001" en "En maintenance". \par
+ 5. Supprimer l'équipement "SCN001". \par
+ 6. Afficher uniquement les équipements fonctionnels. \par
+ 7. Compter le nombre total d'équipements. \par
+ 8. Compter le nombre d'équipements fonctionnels. \par
+\end{flushleft}
+\textbf{solution:}\par
+    \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp4ex2.png}
+    \caption{Exercice 2 : }
+    \label{fig:tp4tp4ex2}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp4re2.png}
+    \caption{ }
+    \label{fig:tp4tp4re2.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 3 : Suivi des constantes vitales  }
+Un système de surveillance enregistre les constantes vitales d'un patient :\par
+\texttt{constantes = \{"temperature": 37.2, "frequence\_cardiaque": 78, "frequence\_respiratoire": 16, "saturation\_oxygene": 98\}} \par
+\textbf{Travail demandé : }\par
+ 1. Afficher toutes les constantes.\par
+ 2. Afficher la température. \par
+ 3. Modifier la fréquence cardiaque à 82. \par
+ 4. Ajouter une nouvelle constante : "pression\_arterielle".\par
+ 5. Afficher toutes les clés et leurs valeurs. \par
+ 6. Calculer la moyenne des valeurs numériques du dictionnaire.\par
+ 7. Créer une liste contenant uniquement les noms des constantes.\par
+ Remarque : les valeurs sont utilisées ici à des fins d'exercice informatique et ne constituent pas des\par 
+ seuils médicaux d'interprétation. \par
+\end{flushleft}
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp4ex3.png}
+    \caption{Exercice 3 : }
+    \label{fig:tp4tp4ex3}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp4re3.png}
+    \caption{ }
+    \label{fig:tp4tp4re3.}
+\end{figure}
+\begin{flushleft}
+\subsubsection{Exercice 4 : Gestion de plusieurs  patients }
+Créer un dictionnaire contenant les informations de trois patients. Chaque patient est représenté par un dictionnaire.\par
+ patients = {    "P001": {        "nom": "Ahmed",        "age": 25,        "temperature": 37.1    },    \par
+ "P002": {        "nom": "Sara",        "age": 30,        "temperature": 36.8    },    \par
+ "P003": {         "nom": "Youssef",        "age": 40,        "temperature": 37.5    }} \par
+\textbf{Travail demandé : }\par
+ 1. Afficher les informations de tous les patients. \par
+ 2. Afficher le nom du patient "P002". \par
+ 3. Afficher la température du patient "P003".\par
+ 4. Ajouter un quatrième patient. \par
+ 5. Modifier l'âge du patient "P001". \par
+ 6. Calculer la température moyenne des patients. 7. Afficher les patients dont la température enregistrée est supérieure à 37.0.\par
+ 8. Afficher le nombre total de patients. \par
+\end{flushleft}
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp4ex4.png}
+    \caption{Exercice 4 : }
+    \label{fig:tp4tp4ex4}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp4re4.png}
+    \caption{ }
+    \label{fig:tp4tp4re4.}
+\end{figure}
+\newpage
+\begin{flushleft}
+\section{ TP 5 : Les chaînes de caractères (Strings) }
+\subsection{Exercice 1 : Nettoyage des données }
+\textbf{Énoncé des exercices}:\par
+Un système reçoit les informations suivantes :\par
+ identifiant = "  p001-2026  " \par
+\textbf{Travail demandé : }\par
+ 1. Afficher la chaîne initiale. \par
+ 2. Supprimer les espaces au début et à la fin. \par
+ 3. Convertir la chaîne en majuscules.\par
+ 4. Remplacer le tiret par un underscore \par
+ 5. Vérifier si la chaîne commence par "P001". \par
+ 6. Vérifier si la chaîne contient "2026". \par
+ 7. Afficher le résultat final. \par
+\end{flushleft}
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp5ex1.png}
+    \caption{Exercice 1 : }
+    \label{fig:tp4tp5ex1}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp5re1.png}
+    \caption{ }
+    \label{fig:tp4tp5re1.}
+\end{figure}
+\begin{flushleft}
+\subsection{Exercice 2 :  Analyse d'un compte rendu biomédical  }
+\textbf{Énoncé des exercices}:\par
+On dispose du texte suivant :\par
+ rapport = """Patient : AhmedExamen : ECGFrequence cardiaque : 78Resultat : Normal\par
+\textbf{Travail demandé :}\par
+ 1. Afficher le rapport complet.\par
+ 2. Compter le nombre de caractères.\par
+ 3. Compter le nombre de fois où le mot "ECG" apparaît. \par 
+ 4. Vérifier si le rapport contient le mot "Normal". \par 
+ 5. Remplacer "Normal" par "À vérifier" dans une nouvelle chaîne. \par 
+ 6. Séparer le rapport en lignes avec splitlines(). \par
+\end{flushleft}
+\textbf{solution:}\par
+   \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp5ex2.png}
+    \caption{Exercice 2 : }
+    \label{fig:tp4tp5ex2}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp5re2.png}
+    \caption{ }
+    \label{fig:tp4tp5re2.}
+\end{figure}
+\begin{flushleft}
+\subsection{Exercice 3 :: Analyse d'un texte  }
+\textbf{Énoncé des exercices}:\par
+Écrire un programme qui demande à l'utilisateur de saisir une phrase relative au domaine biomédical.\par
+ Le programme doit : \par
+ 1. Afficher la phrase en majuscules.\par
+ 2. Afficher la phrase en minuscules. \par
+ 3. Compter le nombre de caractères.\par
+ 4. Compter le nombre de mots.\par
+ 5. Compter le nombre de voyelles.\par
+ 6. Afficher les mots séparément. \par
+ 7. Afficher le mot le plus long. \par
+\end{flushleft}
+\textbf{solution:}\par
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp5ex3.png}
+    \caption{Exercice 3 : }
+    \label{fig:tp4tp5ex3}
+\end{figure}
+\textbf{Résultat d'exécution}\par
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/tp4tp5re3.png}
+    \caption{ }
+    \label{fig:tp4tp5re3.}
+\end{figure}
+
+
+\subsection{Conclusion du TP5}
+
+Ce travail pratique nous a permis de maîtriser les spécificités et les avantages de chaque structure de données (mutabilité des listes, immuabilité des tuples, unicité des ensembles et association clé-valeur des dictionnaires). Ces compétences sont indispensables pour gérer efficacement des données complexes et structurées dans le développement d'applications réelles.
+
+\begin{flushleft}
+

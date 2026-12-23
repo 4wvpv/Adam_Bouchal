@@ -1,0 +1,1683 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.20)  23 DEC 2026 15:23
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"c:/Users/A M I R S T O R E/Desktop/cours enta S1/LATEX/TPS.tex"
+(c:/Users/A M I R S T O R E/Desktop/cours enta S1/LATEX/TPS.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+(c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2026-06-04 v1.4n Standard LaTeX document class
+(c:/texlive/2026/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@chapter=\count277
+\c@section=\count278
+\c@subsection=\count279
+\c@subsubsection=\count280
+\c@paragraph=\count281
+\c@subparagraph=\count282
+\c@figure=\count283
+\c@table=\count284
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (c:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+) (c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+) (c:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count285
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2104.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2105.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2106.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2108.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2133.
+\U@D=\dimen151
+\l@unhyphenated=\language91
+ (c:/texlive/2026/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count286
+ (c:/texlive/2026/texmf-dist/tex/generic/babel/locale/fr/babel-french.tex)
+Package babel Info: Importing font and identification data for 'french'
+(babel)             from babel-fr.ini. Reported on input line 4485.
+ (c:/texlive/2026/texmf-dist/tex/generic/babel-french/french.ldf
+Language: french 2026-11-08 v4.1c French support from the babel system
+ (c:/texlive/2026/texmf-dist/tex/generic/babel-french/french3.ldf
+Language: french 2026-11-08 v3.7g French support from the babel system
+\FB@stdchar=\count287
+Package babel Info: Making : an active character on input line 285.
+Package babel Info: Making ; an active character on input line 286.
+Package babel Info: Making ! an active character on input line 287.
+Package babel Info: Making ? an active character on input line 288.
+\FBguill@level=\count288
+\FBold@everypar=\toks19
+\FB@Mht=\dimen152
+\mc@charclass=\count289
+\mc@charfam=\count290
+\mc@charslot=\count291
+\std@mcc=\count292
+\dec@mcc=\count293
+\listindentFB=\dimen153
+\descindentFB=\dimen154
+\labelwidthFB=\dimen155
+\labelfullwidthFB=\dimen156
+\FB@pardim=\dimen157
+\parindentFFN=\dimen158
+\FBfnindent=\dimen159
+))) (c:/texlive/2026/texmf-dist/tex/latex/carlisle/scalefnt.sty) (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks20
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen160
+\Gin@req@width=\dimen161
+) (c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2026/11/15 v6.2 Page Geometry
+ (c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
+ (c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2026/11/17 v1.0h TeX engine tests
+))
+\Gm@cnth=\count294
+\Gm@cntv=\count295
+\c@Gm@tempcnt=\count296
+\Gm@bindingoffset=\dimen162
+\Gm@wd@mp=\dimen163
+\Gm@odd@mp=\dimen164
+\Gm@even@mp=\dimen165
+\Gm@layoutwidth=\dimen166
+\Gm@layoutheight=\dimen167
+\Gm@layouthoffset=\dimen168
+\Gm@layoutvoffset=\dimen169
+\Gm@dimlist=\toks21
+) (c:/texlive/2026/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+) (c:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count297
+\float@exts=\toks22
+\float@box=\box53
+\@float@everytoks=\toks23
+\@floatcapt=\box54
+) (c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count298
+) (./TPS.aux
+Package babel Info: 'french' activates 'french' shorthands.
+(babel)             Reported on input line 8.
+)
+\openout1 = `TPS.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Info: Redefining \degres on input line 36.
+ (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count299
+\scratchdimen=\dimen170
+\scratchbox=\box55
+\nofMPsegments=\count300
+\nofMParguments=\count301
+\everyMPshowfont=\toks24
+\MPscratchCnt=\count302
+\MPscratchDim=\dimen171
+\MPnumerator=\count303
+\makeMPintoPDFobject=\count304
+\everyMPtoPDFconversion=\toks25
+) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=702.78308pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-38.1381pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package babel Info: Main language set to 'french'.
+<logo_ENTAL.png, id=1, 1606.0pt x 401.5pt>
+File: logo_ENTAL.png Graphic file (type png)
+<use logo_ENTAL.png>
+Package pdftex.def Info: logo_ENTAL.png  used on input line 45.
+(pdftex.def)             Requested size: 256.0748pt x 64.01463pt.
+[1
+
+{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <./logo_ENTAL.png>] [1
+
+]
+Overfull \hbox (6.31142pt too wide) in paragraph at lines 154--158
+\T1/cmr/m/n/14.4 tiques en pro-gram-ma-tion et d'ac-qué-rir une pre-mière ex-pé-rience dans la concep-
+ []
+
+[2
+
+] (./TPS.toc
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 5.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 5.
+ [3
+
+
+] [4])
+\tf@toc=\write3
+\openout3 = `TPS.toc'.
+
+ [5]
+Chapitre 1.
+[1
+
+
+] [2]
+Chapitre 2.
+
+Underfull \hbox (badness 10000) in paragraph at lines 329--330
+
+ []
+
+<tp0ex1.png, id=38, 594.72188pt x 106.14656pt>
+File: tp0ex1.png Graphic file (type png)
+<use tp0ex1.png>
+Package pdftex.def Info: tp0ex1.png  used on input line 337.
+(pdftex.def)             Requested size: 318.66948pt x 56.87611pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 331--340
+
+ []
+
+[3
+
+]
+<tp0re1.png, id=42, 405.01312pt x 57.96657pt>
+File: tp0re1.png Graphic file (type png)
+<use tp0re1.png>
+Package pdftex.def Info: tp0re1.png  used on input line 344.
+(pdftex.def)             Requested size: 318.66948pt x 45.60999pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 341--347
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 354--355
+
+ []
+
+<tp0ex2.png, id=43, 551.05875pt x 143.78719pt>
+File: tp0ex2.png Graphic file (type png)
+<use tp0ex2.png>
+Package pdftex.def Info: tp0ex2.png  used on input line 364.
+(pdftex.def)             Requested size: 318.66948pt x 83.15309pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 358--367
+
+ []
+
+[4 <./tp0ex1.png> <./tp0re1.png>]
+<tp0re2.png, id=50, 193.47281pt x 102.3825pt>
+File: tp0re2.png Graphic file (type png)
+<use tp0re2.png>
+Package pdftex.def Info: tp0re2.png  used on input line 371.
+(pdftex.def)             Requested size: 318.66948pt x 168.63638pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 368--374
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 381--382
+
+ []
+
+<tp0ex3.png, id=51, 885.3075pt x 275.0275pt>
+File: tp0ex3.png Graphic file (type png)
+<use tp0ex3.png>
+Package pdftex.def Info: tp0ex3.png  used on input line 392.
+(pdftex.def)             Requested size: 318.66948pt x 98.99722pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--395
+
+ []
+
+[5 <./tp0ex2.png> <./tp0re2.png>]
+<tp0re3.png, id=57, 253.94875pt x 136.51pt>
+File: tp0re3.png Graphic file (type png)
+<use tp0re3.png>
+Package pdftex.def Info: tp0re3.png  used on input line 399.
+(pdftex.def)             Requested size: 318.66948pt x 171.3057pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 396--402
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--410
+
+ []
+
+<tp0ex4.png, id=58, 1242.6425pt x 196.735pt>
+File: tp0ex4.png Graphic file (type png)
+<use tp0ex4.png>
+Package pdftex.def Info: tp0ex4.png  used on input line 415.
+(pdftex.def)             Requested size: 318.66948pt x 50.45042pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--418
+
+ []
+
+<tp0re4.png, id=59, 502.87875pt x 54.2025pt>
+File: tp0re4.png Graphic file (type png)
+<use tp0re4.png>
+Package pdftex.def Info: tp0re4.png  used on input line 422.
+(pdftex.def)             Requested size: 318.66948pt x 34.34706pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 419--425
+
+ []
+
+[6 <./tp0ex3.png (PNG copy)> <./tp0re3.png (PNG copy)> <./tp0ex4.png (PNG copy)>] [7 <./tp0re4.png (PNG copy)>]
+Chapitre 3.
+<tp1ex1.png, id=67, 550.30594pt x 64.74188pt>
+File: tp1ex1.png Graphic file (type png)
+<use tp1ex1.png>
+Package pdftex.def Info: tp1ex1.png  used on input line 433.
+(pdftex.def)             Requested size: 318.66948pt x 37.49202pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 428--436
+
+ []
+
+<tp1re1.png, id=68, 395.22656pt x 40.65187pt>
+File: tp1re1.png Graphic file (type png)
+<use tp1re1.png>
+Package pdftex.def Info: tp1re1.png  used on input line 440.
+(pdftex.def)             Requested size: 318.66948pt x 32.77771pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 437--443
+
+ []
+
+<tp1ex2.png, id=69, 409.53pt x 93.34875pt>
+File: tp1ex2.png Graphic file (type png)
+<use tp1ex2.png>
+Package pdftex.def Info: tp1ex2.png  used on input line 450.
+(pdftex.def)             Requested size: 318.66948pt x 72.64221pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 445--453
+
+ []
+
+[8
+
+ <./tp1ex1.png> <./tp1re1.png>]
+<tp1re2.png, id=75, 531.9875pt x 82.3075pt>
+File: tp1re2.png Graphic file (type png)
+<use tp1re2.png>
+Package pdftex.def Info: tp1re2.png  used on input line 457.
+(pdftex.def)             Requested size: 318.66948pt x 49.30449pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 454--460
+
+ []
+
+<tp1ex3.png, id=76, 185.19188pt x 53.19875pt>
+File: tp1ex3.png Graphic file (type png)
+<use tp1ex3.png>
+Package pdftex.def Info: tp1ex3.png  used on input line 467.
+(pdftex.def)             Requested size: 318.66948pt x 91.54306pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 462--470
+
+ []
+
+<tp1re3.png, id=77, 156.585pt x 42.1575pt>
+File: tp1re3.png Graphic file (type png)
+<use tp1re3.png>
+Package pdftex.def Info: tp1re3.png  used on input line 474.
+(pdftex.def)             Requested size: 318.66948pt x 85.80714pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 471--477
+
+ []
+
+[9 <./tp1ex2.png> <./tp1re2.png (PNG copy)> <./tp1ex3.png>]
+<tp1ex4.png, id=83, 680.5425pt x 91.84312pt>
+File: tp1ex4.png Graphic file (type png)
+<use tp1ex4.png>
+Package pdftex.def Info: tp1ex4.png  used on input line 484.
+(pdftex.def)             Requested size: 318.66948pt x 43.0065pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 479--487
+
+ []
+
+<tp1re4.png, id=84, 643.40375pt x 83.31125pt>
+File: tp1re4.png Graphic file (type png)
+<use tp1re4.png>
+Package pdftex.def Info: tp1re4.png  used on input line 491.
+(pdftex.def)             Requested size: 318.66948pt x 41.26398pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 488--494
+
+ []
+
+<tp1ex5.png, id=85, 728.7225pt x 92.59593pt>
+File: tp1ex5.png Graphic file (type png)
+<use tp1ex5.png>
+Package pdftex.def Info: tp1ex5.png  used on input line 501.
+(pdftex.def)             Requested size: 318.66948pt x 40.49083pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 496--504
+
+ []
+
+[10 <./tp1re3.png (PNG copy)> <./tp1ex4.png> <./tp1re4.png (PNG copy)>]
+<tp1re5.png, id=90, 726.715pt x 82.3075pt>
+File: tp1re5.png Graphic file (type png)
+<use tp1re5.png>
+Package pdftex.def Info: tp1re5.png  used on input line 508.
+(pdftex.def)             Requested size: 318.66948pt x 36.09357pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 505--511
+
+ []
+
+<tp1ex6.png, id=91, 828.84656pt x 153.57375pt>
+File: tp1ex6.png Graphic file (type png)
+<use tp1ex6.png>
+Package pdftex.def Info: tp1ex6.png  used on input line 518.
+(pdftex.def)             Requested size: 318.66948pt x 59.04288pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 513--521
+
+ []
+
+<tp1re6.png, id=92, 791.95876pt x 166.6225pt>
+File: tp1re6.png Graphic file (type png)
+<use tp1re6.png>
+Package pdftex.def Info: tp1re6.png  used on input line 525.
+(pdftex.def)             Requested size: 318.66948pt x 67.04698pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 522--528
+
+ []
+
+<tp1ex7.png, id=93, 647.41875pt x 243.91125pt>
+File: tp1ex7.png Graphic file (type png)
+<use tp1ex7.png>
+Package pdftex.def Info: tp1ex7.png  used on input line 536.
+(pdftex.def)             Requested size: 318.66948pt x 120.0572pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 530--539
+
+ []
+
+[11 <./tp1ex5.png> <./tp1re5.png (PNG copy)> <./tp1ex6.png> <./tp1re6.png (PNG copy)>]
+<tp1re7.png, id=99, 368.37625pt x 118.4425pt>
+File: tp1re7.png Graphic file (type png)
+<use tp1re7.png>
+Package pdftex.def Info: tp1re7.png  used on input line 543.
+(pdftex.def)             Requested size: 318.66948pt x 102.46037pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 540--546
+
+ []
+
+<tp1ex8.png, id=100, 677.53125pt x 238.64156pt>
+File: tp1ex8.png Graphic file (type png)
+<use tp1ex8.png>
+Package pdftex.def Info: tp1ex8.png  used on input line 553.
+(pdftex.def)             Requested size: 318.66948pt x 112.24529pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 548--556
+
+ []
+
+[12 <./tp1ex7.png> <./tp1re7.png (PNG copy)>]
+<tp1re8.png, id=105, 754.82pt x 266.9975pt>
+File: tp1re8.png Graphic file (type png)
+<use tp1re8.png>
+Package pdftex.def Info: tp1re8.png  used on input line 560.
+(pdftex.def)             Requested size: 318.66948pt x 112.72076pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 557--563
+
+ []
+
+<tp1ex9.png, id=106, 748.29562pt x 121.95563pt>
+File: tp1ex9.png Graphic file (type png)
+<use tp1ex9.png>
+Package pdftex.def Info: tp1ex9.png  used on input line 571.
+(pdftex.def)             Requested size: 318.66948pt x 51.93558pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 565--574
+
+ []
+
+<tp1re9.png, id=107, 750.805pt x 79.29625pt>
+File: tp1re9.png Graphic file (type png)
+<use tp1re9.png>
+Package pdftex.def Info: tp1re9.png  used on input line 578.
+(pdftex.def)             Requested size: 318.66948pt x 33.65628pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 575--581
+
+ []
+
+[13 <./tp1ex8.png> <./tp1re8.png (PNG copy)> <./tp1ex9.png>]
+<tp1ex10.png, id=114, 841.64438pt x 112.16907pt>
+File: tp1ex10.png Graphic file (type png)
+<use tp1ex10.png>
+Package pdftex.def Info: tp1ex10.png  used on input line 590.
+(pdftex.def)             Requested size: 318.66948pt x 42.47064pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 583--593
+
+ []
+
+<tp1re10.png, id=115, 1046.91125pt x 85.31876pt>
+File: tp1re10.png Graphic file (type png)
+<use tp1re10.png>
+Package pdftex.def Info: tp1re10.png  used on input line 597.
+(pdftex.def)             Requested size: 318.66948pt x 25.96944pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 594--600
+
+ []
+
+<tp1ex11.png, id=116, 769.37437pt x 205.5178pt>
+File: tp1ex11.png Graphic file (type png)
+<use tp1ex11.png>
+Package pdftex.def Info: tp1ex11.png  used on input line 607.
+(pdftex.def)             Requested size: 318.66948pt x 85.12523pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 602--610
+
+ []
+
+[14 <./tp1re9.png (PNG copy)> <./tp1ex10.png> <./tp1re10.png (PNG copy)>]
+<tp1re11.png, id=121, 868.24374pt x 156.585pt>
+File: tp1re11.png Graphic file (type png)
+<use tp1re11.png>
+Package pdftex.def Info: tp1re11.png  used on input line 614.
+(pdftex.def)             Requested size: 318.66948pt x 57.47202pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--617
+
+ []
+
+<tp1ex12.png, id=122, 761.84625pt x 211.54031pt>
+File: tp1ex12.png Graphic file (type png)
+<use tp1ex12.png>
+Package pdftex.def Info: tp1ex12.png  used on input line 624.
+(pdftex.def)             Requested size: 318.66948pt x 88.48157pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 619--627
+
+ []
+
+<tp1re12.png, id=123, 655.44875pt x 191.71625pt>
+File: tp1re12.png Graphic file (type png)
+<use tp1re12.png>
+Package pdftex.def Info: tp1re12.png  used on input line 631.
+(pdftex.def)             Requested size: 318.66948pt x 93.21043pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 628--634
+
+ []
+
+[15 <./tp1ex11.png> <./tp1re11.png (PNG copy)> <./tp1ex12.png>]
+<tp1ex13.png, id=129, 719.68875pt x 188.95593pt>
+File: tp1ex13.png Graphic file (type png)
+<use tp1ex13.png>
+Package pdftex.def Info: tp1ex13.png  used on input line 641.
+(pdftex.def)             Requested size: 318.66948pt x 83.66849pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 636--644
+
+ []
+
+<tp1re13.png, id=130, 814.04124pt x 191.71625pt>
+File: tp1re13.png Graphic file (type png)
+<use tp1re13.png>
+Package pdftex.def Info: tp1re13.png  used on input line 648.
+(pdftex.def)             Requested size: 318.66948pt x 75.04987pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 645--651
+
+ []
+
+[16 <./tp1re12.png (PNG copy)> <./tp1ex13.png> <./tp1re13.png (PNG copy)>]
+<tp1ex14.png, id=135, 813.79031pt x 143.78719pt>
+File: tp1ex14.png Graphic file (type png)
+<use tp1ex14.png>
+Package pdftex.def Info: tp1ex14.png  used on input line 659.
+(pdftex.def)             Requested size: 318.66948pt x 56.30495pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 656--662
+
+ []
+
+<tp1re14.png, id=136, 755.82375pt x 114.4275pt>
+File: tp1re14.png Graphic file (type png)
+<use tp1re14.png>
+Package pdftex.def Info: tp1re14.png  used on input line 666.
+(pdftex.def)             Requested size: 318.66948pt x 48.2443pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 663--669
+
+ []
+
+[17 <./tp1ex14.png> <./tp1re14.png (PNG copy)>]
+Chapitre 4.
+
+Underfull \hbox (badness 10000) in paragraph at lines 681--682
+
+ []
+
+<tp2ex1.png, id=142, 449.17813pt x 98.3675pt>
+File: tp2ex1.png Graphic file (type png)
+<use tp2ex1.png>
+Package pdftex.def Info: tp2ex1.png  used on input line 688.
+(pdftex.def)             Requested size: 318.66948pt x 69.78885pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 685--691
+
+ []
+
+[18
+
+]
+<tp2re1.png, id=146, 258.9675pt x 96.36pt>
+File: tp2re1.png Graphic file (type png)
+<use tp2re1.png>
+Package pdftex.def Info: tp2re1.png  used on input line 695.
+(pdftex.def)             Requested size: 318.66948pt x 118.58676pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 692--698
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 701--702
+
+ []
+
+<tp2ex2.png, id=147, 368.87813pt x 82.80937pt>
+File: tp2ex2.png Graphic file (type png)
+<use tp2ex2.png>
+Package pdftex.def Info: tp2ex2.png  used on input line 708.
+(pdftex.def)             Requested size: 318.66948pt x 71.53813pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 705--711
+
+ []
+
+<tp2re2.png, id=148, 298.11375pt x 69.25874pt>
+File: tp2re2.png Graphic file (type png)
+<use tp2re2.png>
+Package pdftex.def Info: tp2re2.png  used on input line 715.
+(pdftex.def)             Requested size: 318.66948pt x 74.03847pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 712--718
+
+ []
+
+[19 <./tp2ex1.png> <./tp2re1.png (PNG copy)> <./tp2ex2.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 721--722
+
+ []
+
+<tp2ex3.png, id=155, 327.2225pt x 72.77188pt>
+File: tp2ex3.png Graphic file (type png)
+<use tp2ex3.png>
+Package pdftex.def Info: tp2ex3.png  used on input line 728.
+(pdftex.def)             Requested size: 318.66948pt x 70.86955pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 725--731
+
+ []
+
+<tp2re3.png, id=156, 530.98375pt x 73.27374pt>
+File: tp2re3.png Graphic file (type png)
+<use tp2re3.png>
+Package pdftex.def Info: tp2re3.png  used on input line 735.
+(pdftex.def)             Requested size: 318.66948pt x 43.97575pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 732--738
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 741--742
+
+ []
+
+<tp2ex4.png, id=157, 453.695pt x 93.34875pt>
+File: tp2ex4.png Graphic file (type png)
+<use tp2ex4.png>
+Package pdftex.def Info: tp2ex4.png  used on input line 748.
+(pdftex.def)             Requested size: 318.66948pt x 65.56729pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 745--751
+
+ []
+
+[20 <./tp2re2.png (PNG copy)> <./tp2ex3.png> <./tp2re3.png (PNG copy)>]
+<tp2re4.png, id=162, 351.3125pt x 70.2625pt>
+File: tp2re4.png Graphic file (type png)
+<use tp2re4.png>
+Package pdftex.def Info: tp2re4.png  used on input line 755.
+(pdftex.def)             Requested size: 318.66948pt x 63.73846pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 752--758
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 761--762
+
+ []
+
+<tp2ex5.png, id=163, 498.36188pt x 87.82813pt>
+File: tp2ex5.png Graphic file (type png)
+<use tp2ex5.png>
+Package pdftex.def Info: tp2ex5.png  used on input line 768.
+(pdftex.def)             Requested size: 318.66948pt x 56.16154pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 765--771
+
+ []
+
+<tp2re5.png, id=164, 331.2375pt x 68.255pt>
+File: tp2re5.png Graphic file (type png)
+<use tp2re5.png>
+Package pdftex.def Info: tp2re5.png  used on input line 775.
+(pdftex.def)             Requested size: 318.66948pt x 65.66777pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 772--778
+
+ []
+
+[21 <./tp2ex4.png> <./tp2re4.png (PNG copy)> <./tp2ex5.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 781--782
+
+ []
+
+<tp2ex6.png, id=170, 370.88562pt x 101.37875pt>
+File: tp2ex6.png Graphic file (type png)
+<use tp2ex6.png>
+Package pdftex.def Info: tp2ex6.png  used on input line 788.
+(pdftex.def)             Requested size: 318.66948pt x 87.10667pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 785--791
+
+ []
+
+<tp2re6.png, id=171, 444.66125pt x 98.3675pt>
+File: tp2re6.png Graphic file (type png)
+<use tp2re6.png>
+Package pdftex.def Info: tp2re6.png  used on input line 795.
+(pdftex.def)             Requested size: 318.66948pt x 70.4958pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 792--798
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 801--802
+
+ []
+
+[22 <./tp2re5.png (PNG copy)> <./tp2ex6.png> <./tp2re6.png (PNG copy)>]
+<tp2ex7.png, id=176, 457.71pt x 179.67125pt>
+File: tp2ex7.png Graphic file (type png)
+<use tp2ex7.png>
+Package pdftex.def Info: tp2ex7.png  used on input line 808.
+(pdftex.def)             Requested size: 318.66948pt x 125.09732pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 805--811
+
+ []
+
+<tp2re7.png, id=177, 438.63875pt x 222.8325pt>
+File: tp2re7.png Graphic file (type png)
+<use tp2re7.png>
+Package pdftex.def Info: tp2re7.png  used on input line 815.
+(pdftex.def)             Requested size: 318.66948pt x 161.89113pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 812--818
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 821--822
+
+ []
+
+<tp2ex8.png, id=178, 678.28406pt x 250.68657pt>
+File: tp2ex8.png Graphic file (type png)
+<use tp2ex8.png>
+Package pdftex.def Info: tp2ex8.png  used on input line 828.
+(pdftex.def)             Requested size: 318.66948pt x 117.7768pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 825--831
+
+ []
+
+[23 <./tp2ex7.png> <./tp2re7.png (PNG copy)>]
+<tp2re8.png, id=183, 460.72125pt x 162.6075pt>
+File: tp2re8.png Graphic file (type png)
+<use tp2re8.png>
+Package pdftex.def Info: tp2re8.png  used on input line 835.
+(pdftex.def)             Requested size: 318.66948pt x 112.46974pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 832--838
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 841--842
+
+ []
+
+<tp2ex9.png, id=184, 457.71pt x 110.4125pt>
+File: tp2ex9.png Graphic file (type png)
+<use tp2ex9.png>
+Package pdftex.def Info: tp2ex9.png  used on input line 848.
+(pdftex.def)             Requested size: 318.66948pt x 76.87544pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 845--851
+
+ []
+
+[24 <./tp2ex8.png> <./tp2re8.png (PNG copy)>]
+<tp2re9.png, id=189, 350.30875pt x 68.255pt>
+File: tp2re9.png Graphic file (type png)
+<use tp2re9.png>
+Package pdftex.def Info: tp2re9.png  used on input line 855.
+(pdftex.def)             Requested size: 318.66948pt x 62.09442pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 852--858
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 861--862
+
+ []
+
+<tp2ex10.png, id=190, 521.44812pt x 82.80937pt>
+File: tp2ex10.png Graphic file (type png)
+<use tp2ex10.png>
+Package pdftex.def Info: tp2ex10.png  used on input line 868.
+(pdftex.def)             Requested size: 318.66948pt x 50.60713pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 865--871
+
+ []
+
+<tp2re10.png, id=191, 400.49625pt x 67.25125pt>
+File: tp2re10.png Graphic file (type png)
+<use tp2re10.png>
+Package pdftex.def Info: tp2re10.png  used on input line 875.
+(pdftex.def)             Requested size: 318.66948pt x 53.51372pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 872--878
+
+ []
+
+[25 <./tp2ex9.png> <./tp2re9.png (PNG copy)> <./tp2ex10.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 881--882
+
+ []
+
+<tp2ex11.png, id=198, 417.05812pt x 255.95625pt>
+File: tp2ex11.png Graphic file (type png)
+<use tp2ex11.png>
+Package pdftex.def Info: tp2ex11.png  used on input line 888.
+(pdftex.def)             Requested size: 318.66948pt x 195.58327pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 885--891
+
+ []
+
+<tp2re11.png, id=199, 581.17125pt x 67.25125pt>
+File: tp2re11.png Graphic file (type png)
+<use tp2re11.png>
+Package pdftex.def Info: tp2re11.png  used on input line 895.
+(pdftex.def)             Requested size: 318.66948pt x 36.87541pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 892--898
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 901--902
+
+ []
+
+[26 <./tp2re10.png (PNG copy)> <./tp2ex11.png> <./tp2re11.png (PNG copy)>]
+<tp2ex12.png, id=204, 515.42563pt x 158.5925pt>
+File: tp2ex12.png Graphic file (type png)
+<use tp2ex12.png>
+Package pdftex.def Info: tp2ex12.png  used on input line 908.
+(pdftex.def)             Requested size: 318.66948pt x 98.05528pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 905--911
+
+ []
+
+<tp2re12.png, id=205, 673.51625pt x 160.6pt>
+File: tp2re12.png Graphic file (type png)
+<use tp2re12.png>
+Package pdftex.def Info: tp2re12.png  used on input line 915.
+(pdftex.def)             Requested size: 318.66948pt x 75.98682pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 912--918
+
+ []
+
+[27{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <./tp2ex12.png> <./tp2re12.png (PNG copy)>]
+Chapitre 5.
+
+Underfull \hbox (badness 10000) in paragraph at lines 933--934
+
+ []
+
+<tp3ex1.png, id=211, 456.20438pt x 123.96312pt>
+File: tp3ex1.png Graphic file (type png)
+<use tp3ex1.png>
+Package pdftex.def Info: tp3ex1.png  used on input line 944.
+(pdftex.def)             Requested size: 318.66948pt x 86.59389pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 941--947
+
+ []
+
+[28
+
+]
+<tp3re1.png, id=215, 499.8675pt x 60.225pt>
+File: tp3re1.png Graphic file (type png)
+<use tp3re1.png>
+Package pdftex.def Info: tp3re1.png  used on input line 951.
+(pdftex.def)             Requested size: 318.66948pt x 38.39497pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 948--954
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 957--958
+
+ []
+
+<tp3ex2.png, id=216, 437.13312pt x 96.36pt>
+File: tp3ex2.png Graphic file (type png)
+<use tp3ex2.png>
+Package pdftex.def Info: tp3ex2.png  used on input line 964.
+(pdftex.def)             Requested size: 318.66948pt x 70.24661pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 961--967
+
+ []
+
+<tp3re2.png, id=217, 248.93pt x 81.30376pt>
+File: tp3re2.png Graphic file (type png)
+<use tp3re2.png>
+Package pdftex.def Info: tp3re2.png  used on input line 971.
+(pdftex.def)             Requested size: 318.66948pt x 104.09076pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 968--974
+
+ []
+
+[29 <./tp3ex1.png> <./tp3re1.png (PNG copy)> <./tp3ex2.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 977--978
+
+ []
+
+<tp3ex3.png, id=223, 534.99875pt x 173.64874pt>
+File: tp3ex3.png Graphic file (type png)
+<use tp3ex3.png>
+Package pdftex.def Info: tp3ex3.png  used on input line 984.
+(pdftex.def)             Requested size: 318.66948pt x 103.43753pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 981--987
+
+ []
+
+<tp3re3.png, id=224, 393.47pt x 61.22874pt>
+File: tp3re3.png Graphic file (type png)
+<use tp3re3.png>
+Package pdftex.def Info: tp3re3.png  used on input line 991.
+(pdftex.def)             Requested size: 318.66948pt x 49.58846pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 988--994
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 997--998
+
+ []
+
+[30 <./tp3re2.png (PNG copy)> <./tp3ex3.png> <./tp3re3.png (PNG copy)>]
+<tp3ex4.png, id=229, 455.20062pt x 141.52875pt>
+File: tp3ex4.png Graphic file (type png)
+<use tp3ex4.png>
+Package pdftex.def Info: tp3ex4.png  used on input line 1006.
+(pdftex.def)             Requested size: 318.66948pt x 99.08023pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1003--1009
+
+ []
+
+<tp3re4.png, id=230, 388.45125pt x 58.2175pt>
+File: tp3re4.png Graphic file (type png)
+<use tp3re4.png>
+Package pdftex.def Info: tp3re4.png  used on input line 1013.
+(pdftex.def)             Requested size: 318.66948pt x 47.75996pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1010--1016
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1019--1020
+
+ []
+
+<tp3ex5.png, id=231, 372.39125pt x 53.19875pt>
+File: tp3ex5.png Graphic file (type png)
+<use tp3ex5.png>
+Package pdftex.def Info: tp3ex5.png  used on input line 1026.
+(pdftex.def)             Requested size: 318.66948pt x 45.52597pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1029
+
+ []
+
+<tp3re5.png, id=232, 380.42125pt x 291.0875pt>
+File: tp3re5.png Graphic file (type png)
+<use tp3re5.png>
+Package pdftex.def Info: tp3re5.png  used on input line 1033.
+(pdftex.def)             Requested size: 318.66948pt x 243.84558pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1030--1036
+
+ []
+
+[31 <./tp3ex4.png> <./tp3re4.png (PNG copy)> <./tp3ex5.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1039--1040
+
+ []
+
+<tp3ex6.png, id=239, 453.695pt x 108.405pt>
+File: tp3ex6.png Graphic file (type png)
+<use tp3ex6.png>
+Package pdftex.def Info: tp3ex6.png  used on input line 1046.
+(pdftex.def)             Requested size: 318.66948pt x 76.14267pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1043--1049
+
+ []
+
+<tp3re6.png, id=240, 393.47pt x 59.22125pt>
+File: tp3re6.png Graphic file (type png)
+<use tp3re6.png>
+Package pdftex.def Info: tp3re6.png  used on input line 1053.
+(pdftex.def)             Requested size: 318.66948pt x 47.9626pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1050--1056
+
+ []
+
+[32 <./tp3re5.png (PNG copy)> <./tp3ex6.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1059--1060
+
+ []
+
+<tp3ex7.png, id=245, 420.57124pt x 81.80562pt>
+File: tp3ex7.png Graphic file (type png)
+<use tp3ex7.png>
+Package pdftex.def Info: tp3ex7.png  used on input line 1066.
+(pdftex.def)             Requested size: 318.66948pt x 61.98566pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1063--1069
+
+ []
+
+<tp3re7.png, id=246, 367.3725pt x 61.22874pt>
+File: tp3re7.png Graphic file (type png)
+<use tp3re7.png>
+Package pdftex.def Info: tp3re7.png  used on input line 1073.
+(pdftex.def)             Requested size: 318.66948pt x 53.11534pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1070--1076
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1079--1080
+
+ []
+
+<tp3ex8.png, id=247, 480.79625pt x 111.41624pt>
+File: tp3ex8.png Graphic file (type png)
+<use tp3ex8.png>
+Package pdftex.def Info: tp3ex8.png  used on input line 1086.
+(pdftex.def)             Requested size: 318.66948pt x 73.84775pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1083--1089
+
+ []
+
+[33 <./tp3re6.png (PNG copy)> <./tp3ex7.png> <./tp3re7.png (PNG copy)>]
+<tp3re8.png, id=252, 437.635pt x 83.31125pt>
+File: tp3re8.png Graphic file (type png)
+<use tp3re8.png>
+Package pdftex.def Info: tp3re8.png  used on input line 1093.
+(pdftex.def)             Requested size: 318.66948pt x 60.66414pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1090--1096
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1099--1100
+
+ []
+
+<tp3ex9.png, id=253, 549.55313pt x 154.07562pt>
+File: tp3ex9.png Graphic file (type png)
+<use tp3ex9.png>
+Package pdftex.def Info: tp3ex9.png  used on input line 1108.
+(pdftex.def)             Requested size: 318.66948pt x 89.34511pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1105--1111
+
+ []
+
+<tp3re9.png, id=254, 400.49625pt x 57.21375pt>
+File: tp3re9.png Graphic file (type png)
+<use tp3re9.png>
+Package pdftex.def Info: tp3re9.png  used on input line 1115.
+(pdftex.def)             Requested size: 318.66948pt x 45.5266pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1112--1118
+
+ []
+
+[34 <./tp3ex8.png> <./tp3re8.png (PNG copy)> <./tp3ex9.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1121--1122
+
+ []
+
+<tp3ex10.png, id=260, 432.61626pt x 211.28937pt>
+File: tp3ex10.png Graphic file (type png)
+<use tp3ex10.png>
+Package pdftex.def Info: tp3ex10.png  used on input line 1132.
+(pdftex.def)             Requested size: 318.66948pt x 155.6424pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1129--1135
+
+ []
+
+<tp3re10.png, id=261, 436.63126pt x 61.22874pt>
+File: tp3re10.png Graphic file (type png)
+<use tp3re10.png>
+Package pdftex.def Info: tp3re10.png  used on input line 1139.
+(pdftex.def)             Requested size: 318.66948pt x 44.68726pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1136--1142
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1145--1146
+
+ []
+
+[35 <./tp3re9.png (PNG copy)> <./tp3ex10.png> <./tp3re10.png (PNG copy)>]
+<tp3ex11.png, id=266, 407.02063pt x 54.70438pt>
+File: tp3ex11.png Graphic file (type png)
+<use tp3ex11.png>
+Package pdftex.def Info: tp3ex11.png  used on input line 1152.
+(pdftex.def)             Requested size: 318.66948pt x 42.83116pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1149--1155
+
+ []
+
+<tp3re11.png, id=267, 361.35pt x 188.705pt>
+File: tp3re11.png Graphic file (type png)
+<use tp3re11.png>
+Package pdftex.def Info: tp3re11.png  used on input line 1159.
+(pdftex.def)             Requested size: 318.66948pt x 166.41794pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1156--1162
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1165--1166
+
+ []
+
+<tp3ex13.png, id=268, 454.69875pt x 141.52875pt>
+File: tp3ex13.png Graphic file (type png)
+<use tp3ex13.png>
+Package pdftex.def Info: tp3ex13.png  used on input line 1172.
+(pdftex.def)             Requested size: 318.66948pt x 99.19037pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1169--1175
+
+ []
+
+[36 <./tp3ex11.png> <./tp3re11.png (PNG copy)>]
+<tp3re13.png, id=273, 368.37625pt x 82.3075pt>
+File: tp3re13.png Graphic file (type png)
+<use tp3re13.png>
+Package pdftex.def Info: tp3re13.png  used on input line 1179.
+(pdftex.def)             Requested size: 318.66948pt x 71.20126pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1176--1182
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1185--1186
+
+ []
+
+<tp3ex14.png, id=274, 465.74pt x 98.3675pt>
+File: tp3ex14.png Graphic file (type png)
+<use tp3ex14.png>
+Package pdftex.def Info: tp3ex14.png  used on input line 1194.
+(pdftex.def)             Requested size: 318.66948pt x 67.30775pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1191--1197
+
+ []
+
+<tp3re14.png, id=275, 385.44pt x 56.21pt>
+File: tp3re14.png Graphic file (type png)
+<use tp3re14.png>
+Package pdftex.def Info: tp3re14.png  used on input line 1201.
+(pdftex.def)             Requested size: 318.66948pt x 46.47244pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1198--1204
+
+ []
+
+[37 <./tp3ex13.png> <./tp3re13.png (PNG copy)> <./tp3ex14.png>] [38 <./tp3re14.png (PNG copy)>]
+Chapitre 6.
+<tp4tp1ex1.png, id=285, 808.01875pt x 514.92375pt>
+File: tp4tp1ex1.png Graphic file (type png)
+<use tp4tp1ex1.png>
+Package pdftex.def Info: tp4tp1ex1.png  used on input line 1236.
+(pdftex.def)             Requested size: 318.66948pt x 203.07443pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1219--1239
+
+ []
+
+[39
+
+]
+<tp4tp1re1.png, id=289, 640.3925pt x 319.1925pt>
+File: tp4tp1re1.png Graphic file (type png)
+<use tp4tp1re1.png>
+Package pdftex.def Info: tp4tp1re1.png  used on input line 1243.
+(pdftex.def)             Requested size: 318.66948pt x 158.83606pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1240--1246
+
+ []
+
+[40 <./tp4tp1ex1.png> <./tp4tp1re1.png (PNG copy)>]
+<tp4tp1ex2.png, id=293, 714.67pt x 567.11874pt>
+File: tp4tp1ex2.png Graphic file (type png)
+<use tp4tp1ex2.png>
+Package pdftex.def Info: tp4tp1ex2.png  used on input line 1265.
+(pdftex.def)             Requested size: 318.66948pt x 252.87328pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1262--1268
+
+ []
+
+<tp4tp1re2.png, id=294, 711.65875pt x 212.795pt>
+File: tp4tp1re2.png Graphic file (type png)
+<use tp4tp1re2.png>
+Package pdftex.def Info: tp4tp1re2.png  used on input line 1272.
+(pdftex.def)             Requested size: 318.66948pt x 95.28604pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1269--1275
+
+ []
+
+[41 <./tp4tp1ex2.png>]
+<tp4tp1ex3.png, id=298, 791.20593pt x 375.65344pt>
+File: tp4tp1ex3.png Graphic file (type png)
+<use tp4tp1ex3.png>
+Package pdftex.def Info: tp4tp1ex3.png  used on input line 1295.
+(pdftex.def)             Requested size: 318.66948pt x 151.30193pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1292--1298
+
+ []
+
+<tp4tp1re3.png, id=299, 1047.915pt x 217.81375pt>
+File: tp4tp1re3.png Graphic file (type png)
+<use tp4tp1re3.png>
+Package pdftex.def Info: tp4tp1re3.png  used on input line 1302.
+(pdftex.def)             Requested size: 318.66948pt x 66.23534pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1299--1305
+
+ []
+
+[42 <./tp4tp1re2.png (PNG copy)> <./tp4tp1ex3.png>]
+<tp4tp1ex4.png, id=304, 767.86874pt x 328.22626pt>
+File: tp4tp1ex4.png Graphic file (type png)
+<use tp4tp1ex4.png>
+Package pdftex.def Info: tp4tp1ex4.png  used on input line 1322.
+(pdftex.def)             Requested size: 318.66948pt x 136.21635pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1319--1325
+
+ []
+
+<tp4tp1re4.png, id=305, 661.47125pt x 162.6075pt>
+File: tp4tp1re4.png Graphic file (type png)
+<use tp4tp1re4.png>
+Package pdftex.def Info: tp4tp1re4.png  used on input line 1329.
+(pdftex.def)             Requested size: 318.66948pt x 78.33604pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1326--1332
+
+ []
+
+[43 <./tp4tp1re3.png (PNG copy)> <./tp4tp1ex4.png>]
+<tp4tp2ex1.png, id=311, 785.93625pt x 367.3725pt>
+File: tp4tp2ex1.png Graphic file (type png)
+<use tp4tp2ex1.png>
+Package pdftex.def Info: tp4tp2ex1.png  used on input line 1354.
+(pdftex.def)             Requested size: 318.66948pt x 148.95882pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1351--1357
+
+ []
+
+[44 <./tp4tp1re4.png (PNG copy)>]
+<tp4tp2re1.png, id=316, 494.84875pt x 214.8025pt>
+File: tp4tp2re1.png Graphic file (type png)
+<use tp4tp2re1.png>
+Package pdftex.def Info: tp4tp2re1.png  used on input line 1361.
+(pdftex.def)             Requested size: 318.66948pt x 138.3253pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1358--1364
+
+ []
+
+<tp4tp2ex2.png, id=317, 768.8725pt x 338.26375pt>
+File: tp4tp2ex2.png Graphic file (type png)
+<use tp4tp2ex2.png>
+Package pdftex.def Info: tp4tp2ex2.png  used on input line 1380.
+(pdftex.def)             Requested size: 318.66948pt x 140.20134pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1377--1383
+
+ []
+
+[45 <./tp4tp2ex1.png> <./tp4tp2re1.png (PNG copy)>]
+<tp4tp2re2.png, id=321, 540.0175pt x 215.80624pt>
+File: tp4tp2re2.png Graphic file (type png)
+<use tp4tp2re2.png>
+Package pdftex.def Info: tp4tp2re2.png  used on input line 1387.
+(pdftex.def)             Requested size: 318.66948pt x 127.35092pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1384--1390
+
+ []
+
+<tp4tp2ex3.png, id=322, 823.075pt x 430.60875pt>
+File: tp4tp2ex3.png Graphic file (type png)
+<use tp4tp2ex3.png>
+Package pdftex.def Info: tp4tp2ex3.png  used on input line 1407.
+(pdftex.def)             Requested size: 318.66948pt x 166.7146pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1404--1410
+
+ []
+
+[46 <./tp4tp2ex2.png> <./tp4tp2re2.png (PNG copy)>]
+<tp4tp2re3.png, id=326, 553.06625pt x 183.68625pt>
+File: tp4tp2re3.png Graphic file (type png)
+<use tp4tp2re3.png>
+Package pdftex.def Info: tp4tp2re3.png  used on input line 1414.
+(pdftex.def)             Requested size: 318.66948pt x 105.83737pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1411--1417
+
+ []
+
+[47 <./tp4tp2ex3.png> <./tp4tp2re3.png (PNG copy)>]
+<tp4tp3ex1.png, id=330, 808.01875pt x 265.99374pt>
+File: tp4tp3ex1.png Graphic file (type png)
+<use tp4tp3ex1.png>
+Package pdftex.def Info: tp4tp3ex1.png  used on input line 1437.
+(pdftex.def)             Requested size: 318.66948pt x 104.902pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1434--1440
+
+ []
+
+<tp4tp3re1.png, id=331, 774.895pt x 185.69376pt>
+File: tp4tp3re1.png Graphic file (type png)
+<use tp4tp3re1.png>
+Package pdftex.def Info: tp4tp3re1.png  used on input line 1444.
+(pdftex.def)             Requested size: 318.66948pt x 76.36444pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1441--1447
+
+ []
+
+[48 <./tp4tp3ex1.png> <./tp4tp3re1.png (PNG copy)>]
+<tp4tp3ex2.png, id=335, 780.9175pt x 255.95625pt>
+File: tp4tp3ex2.png Graphic file (type png)
+<use tp4tp3ex2.png>
+Package pdftex.def Info: tp4tp3ex2.png  used on input line 1463.
+(pdftex.def)             Requested size: 318.66948pt x 104.44672pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1460--1466
+
+ []
+
+<tp4tp3re2.png, id=336, 594.22pt x 188.705pt>
+File: tp4tp3re2.png Graphic file (type png)
+<use tp4tp3re2.png>
+Package pdftex.def Info: tp4tp3re2.png  used on input line 1470.
+(pdftex.def)             Requested size: 318.66948pt x 101.20236pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1467--1473
+
+ []
+
+<tp4tp3ex3.png, id=337, 791.95876pt x 180.675pt>
+File: tp4tp3ex3.png Graphic file (type png)
+<use tp4tp3ex3.png>
+Package pdftex.def Info: tp4tp3ex3.png  used on input line 1489.
+(pdftex.def)             Requested size: 318.66948pt x 72.70154pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1486--1492
+
+ []
+
+[49 <./tp4tp3ex2.png> <./tp4tp3re2.png (PNG copy)>]
+<tp4tp3re3.png, id=342, 674.52pt x 134.5025pt>
+File: tp4tp3re3.png Graphic file (type png)
+<use tp4tp3re3.png>
+Package pdftex.def Info: tp4tp3re3.png  used on input line 1496.
+(pdftex.def)             Requested size: 318.66948pt x 63.54454pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1493--1499
+
+ []
+
+
+Overfull \hbox (12.49124pt too wide) in paragraph at lines 1513--1513
+[]          \T1/cmtt/m/n/14.4 "taille": 1.75, "poids": 70.5, "groupe_sanguin": "O+"}[] 
+ []
+
+[50 <./tp4tp3ex3.png> <./tp4tp3re3.png (PNG copy)>]
+<tp4tp4ex1.png, id=346, 674.52pt x 401.5pt>
+File: tp4tp4ex1.png Graphic file (type png)
+<use tp4tp4ex1.png>
+Package pdftex.def Info: tp4tp4ex1.png  used on input line 1529.
+(pdftex.def)             Requested size: 318.66948pt x 189.68524pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1526--1532
+
+ []
+
+<tp4tp4re1.png, id=347, 1088.065pt x 581.17125pt>
+File: tp4tp4re1.png Graphic file (type png)
+<use tp4tp4re1.png>
+Package pdftex.def Info: tp4tp4re1.png  used on input line 1536.
+(pdftex.def)             Requested size: 318.66948pt x 170.21138pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1533--1539
+
+ []
+
+[51 <./tp4tp4ex1.png>]
+<tp4tp4ex2.png, id=351, 795.97375pt x 427.5975pt>
+File: tp4tp4ex2.png Graphic file (type png)
+<use tp4tp4ex2.png>
+Package pdftex.def Info: tp4tp4ex2.png  used on input line 1557.
+(pdftex.def)             Requested size: 318.66948pt x 171.18604pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1554--1560
+
+ []
+
+[52 <./tp4tp4re1.png (PNG copy)>]
+<tp4tp4re2.png, id=355, 1169.36874pt x 163.61125pt>
+File: tp4tp4re2.png Graphic file (type png)
+<use tp4tp4re2.png>
+Package pdftex.def Info: tp4tp4re2.png  used on input line 1564.
+(pdftex.def)             Requested size: 318.66948pt x 44.58504pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1561--1567
+
+ []
+
+<tp4tp4ex3.png, id=356, 675.52374pt x 334.24875pt>
+File: tp4tp4ex3.png Graphic file (type png)
+<use tp4tp4ex3.png>
+Package pdftex.def Info: tp4tp4ex3.png  used on input line 1586.
+(pdftex.def)             Requested size: 318.66948pt x 157.67834pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1583--1589
+
+ []
+
+[53 <./tp4tp4ex2.png> <./tp4tp4re2.png (PNG copy)>]
+<tp4tp4re3.png, id=360, 1225.57875pt x 242.9075pt>
+File: tp4tp4re3.png Graphic file (type png)
+<use tp4tp4re3.png>
+Package pdftex.def Info: tp4tp4re3.png  used on input line 1593.
+(pdftex.def)             Requested size: 318.66948pt x 63.15816pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1590--1596
+
+ []
+
+[54 <./tp4tp4ex3.png> <./tp4tp4re3.png (PNG copy)>]
+<tp4tp4ex4.png, id=364, 770.88pt x 744.7825pt>
+File: tp4tp4ex4.png Graphic file (type png)
+<use tp4tp4ex4.png>
+Package pdftex.def Info: tp4tp4ex4.png  used on input line 1615.
+(pdftex.def)             Requested size: 318.66948pt x 307.87434pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1612--1618
+
+ []
+
+<tp4tp4re4.png, id=365, 644.4075pt x 239.89626pt>
+File: tp4tp4re4.png Graphic file (type png)
+<use tp4tp4re4.png>
+Package pdftex.def Info: tp4tp4re4.png  used on input line 1622.
+(pdftex.def)             Requested size: 318.66948pt x 118.63736pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1619--1625
+
+ []
+
+[55 <./tp4tp4ex4.png> <./tp4tp4re4.png (PNG copy)>]
+<tp4tp5ex1.png, id=370, 771.88374pt x 250.9375pt>
+File: tp4tp5ex1.png Graphic file (type png)
+<use tp4tp5ex1.png>
+Package pdftex.def Info: tp4tp5ex1.png  used on input line 1645.
+(pdftex.def)             Requested size: 318.66948pt x 103.59723pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1642--1648
+
+ []
+
+<tp4tp5re1.png, id=371, 405.515pt x 107.40125pt>
+File: tp4tp5re1.png Graphic file (type png)
+<use tp4tp5re1.png>
+Package pdftex.def Info: tp4tp5re1.png  used on input line 1652.
+(pdftex.def)             Requested size: 318.66948pt x 84.40192pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1649--1655
+
+ []
+
+[56 <./tp4tp5ex1.png> <./tp4tp5re1.png (PNG copy)>]
+<tp4tp5ex2.png, id=375, 773.89125pt x 373.395pt>
+File: tp4tp5ex2.png Graphic file (type png)
+<use tp4tp5ex2.png>
+Package pdftex.def Info: tp4tp5ex2.png  used on input line 1672.
+(pdftex.def)             Requested size: 318.66948pt x 153.75385pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1669--1675
+
+ []
+
+<tp4tp5re2.png, id=376, 843.15pt x 160.6pt>
+File: tp4tp5re2.png Graphic file (type png)
+<use tp4tp5re2.png>
+Package pdftex.def Info: tp4tp5re2.png  used on input line 1679.
+(pdftex.def)             Requested size: 318.66948pt x 60.70024pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1676--1682
+
+ []
+
+[57 <./tp4tp5ex2.png> <./tp4tp5re2.png (PNG copy)>]
+<tp4tp5ex3.png, id=380, 767.86874pt x 454.69875pt>
+File: tp4tp5ex3.png Graphic file (type png)
+<use tp4tp5ex3.png>
+Package pdftex.def Info: tp4tp5ex3.png  used on input line 1699.
+(pdftex.def)             Requested size: 318.66948pt x 188.7034pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1696--1702
+
+ []
+
+<tp4tp5re3.png, id=381, 452.69125pt x 239.89626pt>
+File: tp4tp5re3.png Graphic file (type png)
+<use tp4tp5re3.png>
+Package pdftex.def Info: tp4tp5re3.png  used on input line 1706.
+(pdftex.def)             Requested size: 318.66948pt x 168.8743pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1703--1709
+
+ []
+
+[58 <./tp4tp5ex3.png>] [59 <./tp4tp5re3.png (PNG copy)>] [60
+
+] (./TPS.aux)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 5896 strings out of 466967
+ 101847 string characters out of 5407703
+ 525425 words of memory out of 5000000
+ 35328 multiletter control sequences out of 15000+600000
+ 637203 words of font info for 55 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 57i,7n,65p,548b,385s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1440.pfb>
+Output written on TPS.pdf (66 pages, 3087717 bytes).
+PDF statistics:
+ 440 PDF objects out of 1000 (max. 8388607)
+ 182 compressed objects within 2 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 606 words of extra memory for PDF output out of 10000 (max. 10000000)
+
