@@ -1,7 +1,11 @@
-chaine= input("Entrez une chaîne : ")
-caractere= input("Entrez un caractère : ")
-s = 0
-for c in chaine:
-    if c == caractere:
-        s = s + 1
-print("le caractere apparait", s, "fois")
+N = int(input("Entrez le 1er entier : "))
+n = int(input("Entrez le 2ème entier : "))
+if n > N:
+    N = n
+n = int(input("Entrez le 3ème entier : "))
+if n > N:
+    N = n
+n = int(input("Entrez le 4ème entier : "))
+if n > N:
+    N = n
+print("Le plus grand :", N)

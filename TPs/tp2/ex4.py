@@ -1,5 +1,2 @@
-A=int(input("age="))
-if A>=18:
-    print("Personne majeur")
-else:
-    print("personne mineur")
+n=int(input("Veuillez saisir un nombre entier : "))
+print("Le nombre saisi est :", n)

@@ -1,5 +1,3 @@
-l = input("Entrez une lettre : ")
-if l in "aeiouy":
-    print("Voyelle")
-else:
-    print("Consonne")
+T=float(input("saisir une température exprimée en degrés Celsius:"))
+F=9/5*T+32
+print("température en fahrenheit est:",F)

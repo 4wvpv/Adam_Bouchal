@@ -1,5 +1,2 @@
-N=float(input("N="))
-if 0<=N<=20:
-    print(N,"appartient")
-else:
-    print(N,"n'appartient pas")
+B=str(input("saisir votre ville de résidence:"))
+print("vous habitez à:",B)

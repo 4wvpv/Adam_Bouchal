@@ -1,3 +1,5 @@
-N = int(input("Entrez N : "))
-for i in range(1, 11):
-    print(N, "x", i, "=", N * i)
+N=float(input("N="))
+if 0<=N<=20:
+    print(N,"appartient")
+else:
+    print(N,"n'appartient pas")

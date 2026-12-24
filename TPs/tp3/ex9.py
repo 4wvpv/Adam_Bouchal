@@ -1,12 +1,7 @@
-chaine = input("Entrez une chaine : ")
-n = ""
-for c in chaine:
-    if c != " ":
-        n=n+c
-inverse = ""
-for c in n:
-    inverse = c + inverse
-if n == inverse:
-    print(chaine, "est un palindrome")
+c = input("Entrez une lettre : ")
+if "A" <= c <= "Z":
+    print("Lettre majuscule")
+elif "a" <= c <= "z":
+    print("Lettre minuscule")
 else:
-    print(chaine, "n'est pas un palindrome")
+    print("Autre caractère")

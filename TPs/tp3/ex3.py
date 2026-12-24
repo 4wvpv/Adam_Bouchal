@@ -1,7 +1,5 @@
-N = int(input("Donner un entier : "))
-C=0
-while N > 0:
-    N = N // 10
-    C = C + 1
-
-print("Le nombre de chiffres est :", C)
+X=int(input("X="))
+if X<0:
+    print("la valeur absolue de x est:",-X)
+else:
+    print("la valeur absolue de x est:",X)
